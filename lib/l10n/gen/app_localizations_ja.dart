@@ -307,6 +307,30 @@ class AppLocalizationsJa extends AppLocalizations {
   String get dashRecent => '最近の取引';
 
   @override
+  String get dashLayout => 'ホームのレイアウト';
+
+  @override
+  String get dashLayoutSubtitle => 'ホームに表示する項目と順番';
+
+  @override
+  String get dashLayoutHint => '長押ししてドラッグすると順番を変更できます。表示しない項目はオフにしてください。';
+
+  @override
+  String get dashAllHidden => 'ホームの項目がすべて非表示です';
+
+  @override
+  String get sectionAssistant => 'チャットアシスタント';
+
+  @override
+  String get sectionBalance => '残高カード';
+
+  @override
+  String get sectionQuickActions => 'クイック操作';
+
+  @override
+  String get sectionBudgetAlertsHint => '予算の残りが少ないときに表示されます';
+
+  @override
   String get seeAll => 'すべて見る';
 
   @override

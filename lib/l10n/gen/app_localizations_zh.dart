@@ -307,6 +307,30 @@ class AppLocalizationsZh extends AppLocalizations {
   String get dashRecent => '最近交易';
 
   @override
+  String get dashLayout => '自定义首页布局';
+
+  @override
+  String get dashLayoutSubtitle => '首页显示的板块及顺序';
+
+  @override
+  String get dashLayoutHint => '长按后拖动即可调整顺序。关闭不想显示的板块。';
+
+  @override
+  String get dashAllHidden => '首页的所有板块都已隐藏';
+
+  @override
+  String get sectionAssistant => '聊天助手';
+
+  @override
+  String get sectionBalance => '余额卡片';
+
+  @override
+  String get sectionQuickActions => '快捷操作';
+
+  @override
+  String get sectionBudgetAlertsHint => '预算快用完时显示';
+
+  @override
   String get seeAll => '查看全部';
 
   @override

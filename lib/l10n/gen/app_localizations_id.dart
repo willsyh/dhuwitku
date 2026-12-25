@@ -307,6 +307,32 @@ class AppLocalizationsId extends AppLocalizations {
   String get dashRecent => 'Transaksi Terakhir';
 
   @override
+  String get dashLayout => 'Atur Tata Letak Beranda';
+
+  @override
+  String get dashLayoutSubtitle => 'Urutan dan bagian yang tampil di Beranda';
+
+  @override
+  String get dashLayoutHint =>
+      'Tahan lalu geser untuk mengubah urutan. Matikan bagian yang tidak ingin ditampilkan.';
+
+  @override
+  String get dashAllHidden => 'Semua bagian Beranda disembunyikan';
+
+  @override
+  String get sectionAssistant => 'Asisten Chat';
+
+  @override
+  String get sectionBalance => 'Kartu Saldo';
+
+  @override
+  String get sectionQuickActions => 'Tombol Cepat';
+
+  @override
+  String get sectionBudgetAlertsHint =>
+      'Muncul saat ada anggaran yang hampir habis';
+
+  @override
   String get seeAll => 'Lihat semua';
 
   @override

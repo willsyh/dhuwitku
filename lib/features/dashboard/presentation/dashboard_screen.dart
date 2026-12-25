@@ -21,7 +21,9 @@ import '../../statistics/presentation/charts.dart';
 import '../../transactions/presentation/quick_add_sheet.dart';
 import '../../transactions/presentation/transaction_providers.dart';
 import '../../transactions/presentation/transaction_tile.dart';
+import '../domain/dashboard_layout.dart';
 import '../domain/dashboard_summary.dart';
+import 'dashboard_layout_providers.dart';
 
 final dashboardProvider = Provider<AsyncValue<DashboardSummary>>((ref) {
   final now = DateTime.now();
@@ -47,6 +49,7 @@ class DashboardScreen extends ConsumerWidget {
     final money = ref.watch(moneyFormatterProvider);
     final hasDemo = ref.watch(hasDemoDataProvider);
     final festive = ref.watch(festiveThemeProvider);
+    final layout = ref.watch(dashboardLayoutProvider);
 
     return Scaffold(
       body: SafeArea(
@@ -54,76 +57,136 @@ class DashboardScreen extends ConsumerWidget {
         child: async.when(
           loading: () => const LoadingView(),
           error: (e, _) => ErrorView(error: e, onRetry: () => ref.invalidate(transactionsProvider)),
-          data: (d) => ListView(
-            padding: const EdgeInsets.fromLTRB(16, 12, 16, 100),
-            children: [
-              _Header(festive: festive, onScan: () => startReceiptScan(context, ref)),
-              const SizedBox(height: 14),
-              const _AssistantBar(),
-              const SizedBox(height: 16),
-              if (hasDemo) ...[
-                _DemoBanner(
-                  onRemove: () async {
-                    final n = await ref.read(transactionRepositoryProvider).deleteDemoData();
-                    showAppSnack(l.demoRemoved(n));
-                  },
-                ),
-                const SizedBox(height: 12),
-              ],
-              _BalanceCard(summary: d, money: money, festive: festive),
-              const SizedBox(height: 16),
-              _QuickActions(),
-              if (d.budgetAlerts.isNotEmpty) ...[
-                const SizedBox(height: 20),
-                SectionHeader(
-                  title: l.dashBudgetAlerts,
-                  actionLabel: l.manage,
-                  onAction: () => Navigator.pushNamed(context, AppRoutes.budgets),
-                ),
-                for (final s in d.budgetAlerts.take(3))
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 8),
-                    child: BudgetStatusCard(
-                      status: s,
-                      money: money,
-                      onTap: () => Navigator.pushNamed(context, AppRoutes.budgets),
+          data: (d) {
+            final sections = [
+              for (final s in layout.visible) ?_section(context, ref, s, d, money, festive),
+            ];
+            return ListView(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 100),
+              children: [
+                _Header(festive: festive, onScan: () => startReceiptScan(context, ref)),
+                const SizedBox(height: 14),
+                if (hasDemo) ...[
+                  _DemoBanner(
+                    onRemove: () async {
+                      final n = await ref.read(transactionRepositoryProvider).deleteDemoData();
+                      showAppSnack(l.demoRemoved(n));
+                    },
+                  ),
+                  const SizedBox(height: 12),
+                ],
+                for (final (i, w) in sections.indexed) ...[
+                  if (i > 0) const SizedBox(height: 16),
+                  w,
+                ],
+                if (sections.isEmpty)
+                  AppCard(
+                    child: EmptyState(
+                      icon: Icons.dashboard_customize_outlined,
+                      title: l.dashAllHidden,
+                      action: FilledButton.icon(
+                        onPressed: () => Navigator.pushNamed(context, AppRoutes.dashboardLayout),
+                        icon: const Icon(Icons.tune_rounded),
+                        label: Text(l.dashLayout),
+                      ),
+                    ),
+                  )
+                else ...[
+                  const SizedBox(height: 12),
+                  Center(
+                    child: TextButton.icon(
+                      onPressed: () => Navigator.pushNamed(context, AppRoutes.dashboardLayout),
+                      icon: const Icon(Icons.tune_rounded, size: 18),
+                      label: Text(l.dashLayout),
                     ),
                   ),
+                ],
               ],
-              const SizedBox(height: 20),
-              SectionHeader(title: l.dashMonthlySummary),
-              _MonthlyOverview(summary: d, money: money),
-              const SizedBox(height: 20),
-              SectionHeader(
-                title: l.dashRecent,
-                actionLabel: d.recent.isEmpty ? null : l.seeAll,
-                onAction: () => ref.read(homeTabProvider.notifier).select(HomeTab.transactions),
-              ),
-              if (d.recent.isEmpty)
-                AppCard(
-                  child: EmptyState(
-                    icon: Icons.receipt_long_outlined,
-                    title: l.noTransactionsYet,
-                    message: l.dashEmptyMessage,
-                    action: FilledButton.icon(
-                      onPressed: () => showQuickAddSheet(context),
-                      icon: const Icon(Icons.add_rounded),
-                      label: Text(l.recordNow),
-                    ),
-                  ),
-                )
-              else
-                AppCard(
-                  padding: const EdgeInsets.symmetric(vertical: 6),
-                  child: Column(
-                    children: [for (final t in d.recent) TransactionTile(transaction: t)],
-                  ),
-                ),
-            ],
-          ),
+            );
+          },
         ),
       ),
     );
+  }
+
+  /// One home block, or null when it has nothing to show right now.
+  Widget? _section(
+    BuildContext context,
+    WidgetRef ref,
+    DashboardSection section,
+    DashboardSummary d,
+    MoneyFormatter money,
+    FestiveTheme festive,
+  ) {
+    final l = context.l10n;
+    switch (section) {
+      case DashboardSection.assistant:
+        return const _AssistantBar();
+      case DashboardSection.balance:
+        return _BalanceCard(summary: d, money: money, festive: festive);
+      case DashboardSection.quickActions:
+        return _QuickActions();
+      case DashboardSection.budgetAlerts:
+        if (d.budgetAlerts.isEmpty) return null;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SectionHeader(
+              title: l.dashBudgetAlerts,
+              actionLabel: l.manage,
+              onAction: () => Navigator.pushNamed(context, AppRoutes.budgets),
+            ),
+            for (final (i, s) in d.budgetAlerts.take(3).indexed)
+              Padding(
+                padding: EdgeInsets.only(top: i == 0 ? 0 : 8),
+                child: BudgetStatusCard(
+                  status: s,
+                  money: money,
+                  onTap: () => Navigator.pushNamed(context, AppRoutes.budgets),
+                ),
+              ),
+          ],
+        );
+      case DashboardSection.monthlySummary:
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SectionHeader(title: l.dashMonthlySummary),
+            _MonthlyOverview(summary: d, money: money),
+          ],
+        );
+      case DashboardSection.recent:
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SectionHeader(
+              title: l.dashRecent,
+              actionLabel: d.recent.isEmpty ? null : l.seeAll,
+              onAction: () => ref.read(homeTabProvider.notifier).select(HomeTab.transactions),
+            ),
+            if (d.recent.isEmpty)
+              AppCard(
+                child: EmptyState(
+                  icon: Icons.receipt_long_outlined,
+                  title: l.noTransactionsYet,
+                  message: l.dashEmptyMessage,
+                  action: FilledButton.icon(
+                    onPressed: () => showQuickAddSheet(context),
+                    icon: const Icon(Icons.add_rounded),
+                    label: Text(l.recordNow),
+                  ),
+                ),
+              )
+            else
+              AppCard(
+                padding: const EdgeInsets.symmetric(vertical: 6),
+                child: Column(
+                  children: [for (final t in d.recent) TransactionTile(transaction: t)],
+                ),
+              ),
+          ],
+        );
+    }
   }
 }
 

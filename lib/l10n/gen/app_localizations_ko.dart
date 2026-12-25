@@ -307,6 +307,30 @@ class AppLocalizationsKo extends AppLocalizations {
   String get dashRecent => '최근 거래';
 
   @override
+  String get dashLayout => '홈 레이아웃 설정';
+
+  @override
+  String get dashLayoutSubtitle => '홈에 표시할 항목과 순서';
+
+  @override
+  String get dashLayoutHint => '길게 누른 뒤 끌어서 순서를 바꾸세요. 보고 싶지 않은 항목은 끄세요.';
+
+  @override
+  String get dashAllHidden => '홈의 모든 항목이 숨겨져 있습니다';
+
+  @override
+  String get sectionAssistant => '채팅 도우미';
+
+  @override
+  String get sectionBalance => '잔액 카드';
+
+  @override
+  String get sectionQuickActions => '빠른 실행';
+
+  @override
+  String get sectionBudgetAlertsHint => '예산이 얼마 남지 않았을 때 표시됩니다';
+
+  @override
   String get seeAll => '전체 보기';
 
   @override

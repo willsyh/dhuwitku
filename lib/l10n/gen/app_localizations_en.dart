@@ -314,6 +314,31 @@ class AppLocalizationsEn extends AppLocalizations {
   String get dashRecent => 'Recent Transactions';
 
   @override
+  String get dashLayout => 'Customize Home Layout';
+
+  @override
+  String get dashLayoutSubtitle => 'Order and sections shown on Home';
+
+  @override
+  String get dashLayoutHint =>
+      'Press and hold, then drag to reorder. Turn off sections you don\'t want to see.';
+
+  @override
+  String get dashAllHidden => 'All Home sections are hidden';
+
+  @override
+  String get sectionAssistant => 'Chat Assistant';
+
+  @override
+  String get sectionBalance => 'Balance Card';
+
+  @override
+  String get sectionQuickActions => 'Quick Actions';
+
+  @override
+  String get sectionBudgetAlertsHint => 'Appears when a budget is running low';
+
+  @override
   String get seeAll => 'See all';
 
   @override

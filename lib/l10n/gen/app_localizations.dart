@@ -692,6 +692,54 @@ abstract class AppLocalizations {
   /// **'Transaksi Terakhir'**
   String get dashRecent;
 
+  /// No description provided for @dashLayout.
+  ///
+  /// In id, this message translates to:
+  /// **'Atur Tata Letak Beranda'**
+  String get dashLayout;
+
+  /// No description provided for @dashLayoutSubtitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Urutan dan bagian yang tampil di Beranda'**
+  String get dashLayoutSubtitle;
+
+  /// No description provided for @dashLayoutHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Tahan lalu geser untuk mengubah urutan. Matikan bagian yang tidak ingin ditampilkan.'**
+  String get dashLayoutHint;
+
+  /// No description provided for @dashAllHidden.
+  ///
+  /// In id, this message translates to:
+  /// **'Semua bagian Beranda disembunyikan'**
+  String get dashAllHidden;
+
+  /// No description provided for @sectionAssistant.
+  ///
+  /// In id, this message translates to:
+  /// **'Asisten Chat'**
+  String get sectionAssistant;
+
+  /// No description provided for @sectionBalance.
+  ///
+  /// In id, this message translates to:
+  /// **'Kartu Saldo'**
+  String get sectionBalance;
+
+  /// No description provided for @sectionQuickActions.
+  ///
+  /// In id, this message translates to:
+  /// **'Tombol Cepat'**
+  String get sectionQuickActions;
+
+  /// No description provided for @sectionBudgetAlertsHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Muncul saat ada anggaran yang hampir habis'**
+  String get sectionBudgetAlertsHint;
+
   /// No description provided for @seeAll.
   ///
   /// In id, this message translates to:
