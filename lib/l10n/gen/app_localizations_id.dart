@@ -307,6 +307,15 @@ class AppLocalizationsId extends AppLocalizations {
   String get dashRecent => 'Transaksi Terakhir';
 
   @override
+  String get navLabel => 'Label navigasi';
+
+  @override
+  String get navLabelBeside => 'Di samping ikon (tab aktif saja)';
+
+  @override
+  String get navLabelBelow => 'Di bawah ikon (semua tab)';
+
+  @override
   String get dashLayout => 'Atur Tata Letak Beranda';
 
   @override

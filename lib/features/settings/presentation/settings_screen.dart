@@ -125,6 +125,34 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     if (picked != null) await ref.read(languageProvider.notifier).set(picked);
   }
 
+  Future<void> _chooseNavLabel() async {
+    final current = ref.read(navLabelStyleProvider);
+    final picked = await showDialog<NavLabelStyle>(
+      context: context,
+      builder: (context) => SimpleDialog(
+        title: Text(context.l10n.navLabel),
+        children: [
+          RadioGroup<NavLabelStyle>(
+            groupValue: current,
+            onChanged: (v) => Navigator.pop(context, v),
+            child: Column(
+              children: [
+                for (final style in NavLabelStyle.values)
+                  RadioListTile(value: style, title: Text(_navLabelName(context, style))),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+    if (picked != null) await ref.read(navLabelStyleProvider.notifier).set(picked);
+  }
+
+  static String _navLabelName(BuildContext context, NavLabelStyle style) => switch (style) {
+        NavLabelStyle.beside => context.l10n.navLabelBeside,
+        NavLabelStyle.below => context.l10n.navLabelBelow,
+      };
+
   Future<void> _chooseCurrency(CurrencyOption current) async {
     final picked = await showDialog<CurrencyOption>(
       context: context,
@@ -310,6 +338,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final currency = ref.watch(currencyProvider).value ?? currencyOptions.first;
     final hasDemo = ref.watch(hasDemoDataProvider);
     final language = ref.watch(languageProvider);
+    final navLabel = ref.watch(navLabelStyleProvider);
     final l = context.l10n;
 
     final themeLabel = switch (themeMode) {
@@ -336,6 +365,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
               _Item(Icons.palette_outlined, l.theme, subtitle: themeLabel, onTap: _chooseTheme),
               _Item(Icons.celebration_outlined, l.festiveTheme,
                   subtitle: festive.label, onTap: _chooseFestive),
+              _Item(Icons.short_text_rounded, l.navLabel,
+                  subtitle: _navLabelName(context, navLabel), onTap: _chooseNavLabel),
               _Item(Icons.dashboard_customize_outlined, l.dashLayout,
                   subtitle: l.dashLayoutSubtitle,
                   onTap: () => Navigator.pushNamed(context, AppRoutes.dashboardLayout)),

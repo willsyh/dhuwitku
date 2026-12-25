@@ -149,6 +149,32 @@ void main() {
     await disposeApp(tester, db);
   });
 
+  testWidgets('nav labels can be moved under the icons in Settings, and are remembered',
+      (tester) async {
+    final db = await pumpApp(tester);
+    final bar = find.byType(PhysicalShape);
+    Finder barText(String text) => find.descendant(of: bar, matching: find.text(text));
+    // Default: only the selected tab shows its name.
+    expect(barText('Beranda'), findsOneWidget);
+    expect(barText('Transaksi'), findsNothing);
+
+    await tester.tap(find.byTooltip('Pengaturan'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Label navigasi'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Di bawah ikon (semua tab)'));
+    await tester.pumpAndSettle();
+
+    for (final name in ['Beranda', 'Transaksi', 'Statistik', 'Pengaturan']) {
+      expect(barText(name), findsOneWidget, reason: name);
+    }
+    final icon = tester.getCenter(find.descendant(of: bar, matching: find.byIcon(Icons.home_outlined)));
+    expect(tester.getCenter(barText('Beranda')).dy, greaterThan(icon.dy));
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('nav_label_style'), 'below');
+    await disposeApp(tester, db);
+  });
+
   testWidgets('settings opens the About page with the app description', (tester) async {
     final db = await pumpApp(tester);
     await tester.tap(find.byTooltip('Pengaturan'));
@@ -174,10 +200,15 @@ void main() {
     tester.view.physicalSize = const Size(1080, 2340);
     tester.view.devicePixelRatio = 3; // 360 x 780 dp
     await tester.pumpAndSettle();
-    for (final label in ['Transaksi', 'Statistik', 'Pengaturan', 'Beranda']) {
-      await tester.tap(find.byTooltip(label));
+    final container = ProviderScope.containerOf(tester.element(find.byType(HomeShell)));
+    for (final style in NavLabelStyle.values) {
+      await container.read(navLabelStyleProvider.notifier).set(style);
       await tester.pumpAndSettle();
-      expect(tester.takeException(), isNull, reason: 'overflow with $label selected');
+      for (final label in ['Transaksi', 'Statistik', 'Pengaturan', 'Beranda']) {
+        await tester.tap(find.byTooltip(label));
+        await tester.pumpAndSettle();
+        expect(tester.takeException(), isNull, reason: '${style.name}: overflow with $label selected');
+      }
     }
     await disposeApp(tester, db);
   });
@@ -378,6 +409,12 @@ void main() {
       await container.read(languageProvider.notifier).set(lang);
       await tester.pumpAndSettle();
       final l = lookupAppLocalizations(lang.locale);
+      // Names under the icons must fit too, in every language.
+      await container.read(navLabelStyleProvider.notifier).set(NavLabelStyle.below);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull, reason: '${lang.code}: labels below');
+      await container.read(navLabelStyleProvider.notifier).set(NavLabelStyle.beside);
+      await tester.pumpAndSettle();
       for (final tab in [l.navTransactions, l.navStatistics, l.navSettings, l.navHome]) {
         await tester.tap(find.byTooltip(tab));
         await tester.pumpAndSettle();

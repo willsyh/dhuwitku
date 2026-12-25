@@ -314,6 +314,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get dashRecent => 'Recent Transactions';
 
   @override
+  String get navLabel => 'Navigation labels';
+
+  @override
+  String get navLabelBeside => 'Beside the icon (active tab only)';
+
+  @override
+  String get navLabelBelow => 'Below the icon (all tabs)';
+
+  @override
   String get dashLayout => 'Customize Home Layout';
 
   @override

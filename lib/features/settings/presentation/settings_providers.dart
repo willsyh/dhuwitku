@@ -47,6 +47,34 @@ class FestiveThemeNotifier extends Notifier<FestiveTheme> {
 final festiveThemeProvider =
     NotifierProvider<FestiveThemeNotifier, FestiveTheme>(FestiveThemeNotifier.new);
 
+/// Where the bottom bar shows its tab names.
+enum NavLabelStyle {
+  /// Only the selected tab shows its name, next to the icon, in a pill.
+  beside,
+
+  /// Every tab shows its name under the icon.
+  below;
+
+  static NavLabelStyle fromName(String? name) =>
+      values.firstWhere((s) => s.name == name, orElse: () => beside);
+}
+
+class NavLabelStyleNotifier extends Notifier<NavLabelStyle> {
+  static const _key = 'nav_label_style';
+
+  @override
+  NavLabelStyle build() =>
+      NavLabelStyle.fromName(ref.watch(sharedPreferencesProvider).getString(_key));
+
+  Future<void> set(NavLabelStyle style) async {
+    state = style;
+    await ref.read(sharedPreferencesProvider).setString(_key, style.name);
+  }
+}
+
+final navLabelStyleProvider =
+    NotifierProvider<NavLabelStyleNotifier, NavLabelStyle>(NavLabelStyleNotifier.new);
+
 /// App language, stored on the device. Applying it also switches the text used
 /// by non-widget code (see `l10n`).
 class LanguageNotifier extends Notifier<AppLanguage> {

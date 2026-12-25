@@ -692,6 +692,24 @@ abstract class AppLocalizations {
   /// **'Transaksi Terakhir'**
   String get dashRecent;
 
+  /// No description provided for @navLabel.
+  ///
+  /// In id, this message translates to:
+  /// **'Label navigasi'**
+  String get navLabel;
+
+  /// No description provided for @navLabelBeside.
+  ///
+  /// In id, this message translates to:
+  /// **'Di samping ikon (tab aktif saja)'**
+  String get navLabelBeside;
+
+  /// No description provided for @navLabelBelow.
+  ///
+  /// In id, this message translates to:
+  /// **'Di bawah ikon (semua tab)'**
+  String get navLabelBelow;
+
   /// No description provided for @dashLayout.
   ///
   /// In id, this message translates to:

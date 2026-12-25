@@ -307,6 +307,15 @@ class AppLocalizationsJa extends AppLocalizations {
   String get dashRecent => '最近の取引';
 
   @override
+  String get navLabel => 'ナビのラベル';
+
+  @override
+  String get navLabelBeside => 'アイコンの横（選択中のタブのみ）';
+
+  @override
+  String get navLabelBelow => 'アイコンの下（すべてのタブ）';
+
+  @override
   String get dashLayout => 'ホームのレイアウト';
 
   @override

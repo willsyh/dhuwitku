@@ -307,6 +307,15 @@ class AppLocalizationsKo extends AppLocalizations {
   String get dashRecent => '최근 거래';
 
   @override
+  String get navLabel => '탐색 라벨';
+
+  @override
+  String get navLabelBeside => '아이콘 옆 (선택한 탭만)';
+
+  @override
+  String get navLabelBelow => '아이콘 아래 (모든 탭)';
+
+  @override
   String get dashLayout => '홈 레이아웃 설정';
 
   @override

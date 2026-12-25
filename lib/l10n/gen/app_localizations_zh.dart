@@ -307,6 +307,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get dashRecent => '最近交易';
 
   @override
+  String get navLabel => '导航标签';
+
+  @override
+  String get navLabelBeside => '图标旁边（仅当前标签）';
+
+  @override
+  String get navLabelBelow => '图标下方（所有标签）';
+
+  @override
   String get dashLayout => '自定义首页布局';
 
   @override
