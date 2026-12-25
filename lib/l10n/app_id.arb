@@ -1244,5 +1244,133 @@
         "type": "String"
       }
     }
-  }
+  },
+  "badgesTitle": "Badge & Level",
+  "levelThisMonth": "Level pengeluaran bulan ini",
+  "levelIrit": "Irit",
+  "levelSantai": "Santai",
+  "levelRoyal": "Royal",
+  "levelSultan": "Sultan",
+  "levelIritDesc": "Pengeluaran masih di bawah separuh patokan. Mantap!",
+  "levelSantaiDesc": "Pengeluaran masih wajar dan aman.",
+  "levelRoyalDesc": "Sudah mendekati patokan, mulai rem sedikit.",
+  "levelSultanDesc": "Pengeluaran sudah melewati patokan bulan ini.",
+  "levelVsBudget": "{percent}% dari anggaran bulanan {amount}",
+  "@levelVsBudget": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "levelVsAverage": "{percent}% dari rata-rata 3 bulan terakhir {amount}",
+  "@levelVsAverage": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "levelUntilNext": "{amount} lagi sebelum naik ke {level}",
+  "@levelUntilNext": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "levelTop": "Sudah di level tertinggi bulan ini",
+  "levelNoBaseline": "Pasang anggaran bulanan atau catat pengeluaran minimal sebulan untuk melihat level kamu.",
+  "levelNoBaselineShort": "Muncul setelah ada anggaran atau data sebulan",
+  "levelNote": "Level hanya gambaran, bukan target. Makin rendah, makin hemat.",
+  "habitBadges": "Badge Kebiasaan",
+  "badgesEarnedCount": "{count} dari {total} badge sudah didapat",
+  "@badgesEarnedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "badgesNew": "{count} baru",
+  "@badgesNew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeNewLabel": "Baru",
+  "badgeDiligent": "Rajin Mencatat",
+  "badgeDiligentDesc": "Hari dengan catatan di bulan ini",
+  "badgeStreak": "Beruntun",
+  "badgeStreakDesc": "Hari berturut-turut mencatat",
+  "badgeThrifty": "Lebih Hemat",
+  "badgeThriftyDesc": "Lebih sedikit dari bulan lalu sampai tanggal yang sama",
+  "badgeBudgetKeeper": "Taat Anggaran",
+  "badgeBudgetKeeperDesc": "Bulan berturut-turut tidak melewati anggaran",
+  "badgeSaver": "Penabung",
+  "badgeSaverDesc": "Bulan berturut-turut pemasukan lebih besar dari pengeluaran",
+  "badgeDays": "{count} hari",
+  "@badgeDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeMonths": "{count} bulan",
+  "@badgeMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgePercent": "{count}%",
+  "@badgePercent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeProgress": "{current} dari {target} menuju {tier}",
+  "@badgeProgress": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "target": {
+        "type": "String"
+      },
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "badgeMaxed": "{current} · tingkat tertinggi!",
+  "@badgeMaxed": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      }
+    }
+  },
+  "tierNone": "Belum didapat",
+  "tierBronze": "Perunggu",
+  "tierSilver": "Perak",
+  "tierGold": "Emas"
 }

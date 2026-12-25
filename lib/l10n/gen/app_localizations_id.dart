@@ -1783,4 +1783,151 @@ class AppLocalizationsId extends AppLocalizations {
   String sharedShareText(String name) {
     return 'File patungan \"$name\". Buka di Dhuwitku: Pengaturan > Patungan > Buka file dari teman.';
   }
+
+  @override
+  String get badgesTitle => 'Badge & Level';
+
+  @override
+  String get levelThisMonth => 'Level pengeluaran bulan ini';
+
+  @override
+  String get levelIrit => 'Irit';
+
+  @override
+  String get levelSantai => 'Santai';
+
+  @override
+  String get levelRoyal => 'Royal';
+
+  @override
+  String get levelSultan => 'Sultan';
+
+  @override
+  String get levelIritDesc =>
+      'Pengeluaran masih di bawah separuh patokan. Mantap!';
+
+  @override
+  String get levelSantaiDesc => 'Pengeluaran masih wajar dan aman.';
+
+  @override
+  String get levelRoyalDesc => 'Sudah mendekati patokan, mulai rem sedikit.';
+
+  @override
+  String get levelSultanDesc => 'Pengeluaran sudah melewati patokan bulan ini.';
+
+  @override
+  String levelVsBudget(int percent, String amount) {
+    return '$percent% dari anggaran bulanan $amount';
+  }
+
+  @override
+  String levelVsAverage(int percent, String amount) {
+    return '$percent% dari rata-rata 3 bulan terakhir $amount';
+  }
+
+  @override
+  String levelUntilNext(String amount, String level) {
+    return '$amount lagi sebelum naik ke $level';
+  }
+
+  @override
+  String get levelTop => 'Sudah di level tertinggi bulan ini';
+
+  @override
+  String get levelNoBaseline =>
+      'Pasang anggaran bulanan atau catat pengeluaran minimal sebulan untuk melihat level kamu.';
+
+  @override
+  String get levelNoBaselineShort =>
+      'Muncul setelah ada anggaran atau data sebulan';
+
+  @override
+  String get levelNote =>
+      'Level hanya gambaran, bukan target. Makin rendah, makin hemat.';
+
+  @override
+  String get habitBadges => 'Badge Kebiasaan';
+
+  @override
+  String badgesEarnedCount(int count, int total) {
+    return '$count dari $total badge sudah didapat';
+  }
+
+  @override
+  String badgesNew(int count) {
+    return '$count baru';
+  }
+
+  @override
+  String get badgeNewLabel => 'Baru';
+
+  @override
+  String get badgeDiligent => 'Rajin Mencatat';
+
+  @override
+  String get badgeDiligentDesc => 'Hari dengan catatan di bulan ini';
+
+  @override
+  String get badgeStreak => 'Beruntun';
+
+  @override
+  String get badgeStreakDesc => 'Hari berturut-turut mencatat';
+
+  @override
+  String get badgeThrifty => 'Lebih Hemat';
+
+  @override
+  String get badgeThriftyDesc =>
+      'Lebih sedikit dari bulan lalu sampai tanggal yang sama';
+
+  @override
+  String get badgeBudgetKeeper => 'Taat Anggaran';
+
+  @override
+  String get badgeBudgetKeeperDesc =>
+      'Bulan berturut-turut tidak melewati anggaran';
+
+  @override
+  String get badgeSaver => 'Penabung';
+
+  @override
+  String get badgeSaverDesc =>
+      'Bulan berturut-turut pemasukan lebih besar dari pengeluaran';
+
+  @override
+  String badgeDays(int count) {
+    return '$count hari';
+  }
+
+  @override
+  String badgeMonths(int count) {
+    return '$count bulan';
+  }
+
+  @override
+  String badgePercent(int count) {
+    return '$count%';
+  }
+
+  @override
+  String badgeProgress(String current, String target, String tier) {
+    return '$current dari $target menuju $tier';
+  }
+
+  @override
+  String badgeMaxed(String current) {
+    return '$current · tingkat tertinggi!';
+  }
+
+  @override
+  String get tierNone => 'Belum didapat';
+
+  @override
+  String get tierBronze => 'Perunggu';
+
+  @override
+  String get tierSilver => 'Perak';
+
+  @override
+  String get tierGold => 'Emas';
 }

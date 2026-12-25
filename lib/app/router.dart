@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../features/assistant/presentation/assistant_screen.dart';
+import '../features/badges/presentation/badges_screen.dart';
 import '../features/budgets/presentation/budgets_screen.dart';
 import '../features/categories/presentation/categories_screen.dart';
 import '../features/dashboard/presentation/dashboard_layout_screen.dart';
@@ -16,6 +17,7 @@ abstract final class AppRoutes {
   static const assistant = '/assistant';
   static const dashboardLayout = '/dashboard-layout';
   static const shared = '/shared';
+  static const badges = '/badges';
 }
 
 abstract final class AppRouter {
@@ -27,6 +29,7 @@ abstract final class AppRouter {
       AppRoutes.assistant => const AssistantScreen(),
       AppRoutes.dashboardLayout => const DashboardLayoutScreen(),
       AppRoutes.shared => const SharedGroupsScreen(),
+      AppRoutes.badges => const BadgesScreen(),
       _ => const HomeShell(),
     };
     return MaterialPageRoute(builder: (_) => page, settings: settings);

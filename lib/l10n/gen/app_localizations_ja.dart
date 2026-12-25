@@ -1742,4 +1742,144 @@ class AppLocalizationsJa extends AppLocalizations {
   String sharedShareText(String name) {
     return '割り勘ファイル「$name」。Dhuwitkuで開いてください：設定 > 割り勘 > 友達のファイルを開く。';
   }
+
+  @override
+  String get badgesTitle => 'バッジとレベル';
+
+  @override
+  String get levelThisMonth => '今月の支出レベル';
+
+  @override
+  String get levelIrit => '節約';
+
+  @override
+  String get levelSantai => 'のんびり';
+
+  @override
+  String get levelRoyal => 'ぜいたく';
+
+  @override
+  String get levelSultan => '大富豪';
+
+  @override
+  String get levelIritDesc => '支出はいつもの半分未満。いい調子！';
+
+  @override
+  String get levelSantaiDesc => '支出は順調で問題ありません。';
+
+  @override
+  String get levelRoyalDesc => 'いつもの額に近づいています。少し控えめに。';
+
+  @override
+  String get levelSultanDesc => '今月の支出はいつもの額を超えました。';
+
+  @override
+  String levelVsBudget(int percent, String amount) {
+    return '月の予算 $amount の $percent%';
+  }
+
+  @override
+  String levelVsAverage(int percent, String amount) {
+    return '過去3か月の平均 $amount の $percent%';
+  }
+
+  @override
+  String levelUntilNext(String amount, String level) {
+    return 'あと $amount で$level';
+  }
+
+  @override
+  String get levelTop => '今月はすでに最高レベルです';
+
+  @override
+  String get levelNoBaseline => '月の予算を設定するか、1か月以上の支出を記録するとレベルが表示されます。';
+
+  @override
+  String get levelNoBaselineShort => '予算か1か月分のデータで表示されます';
+
+  @override
+  String get levelNote => 'レベルは目安であり目標ではありません。低いほど節約できています。';
+
+  @override
+  String get habitBadges => '習慣バッジ';
+
+  @override
+  String badgesEarnedCount(int count, int total) {
+    return '$total個中$count個のバッジを獲得';
+  }
+
+  @override
+  String badgesNew(int count) {
+    return '新着 $count';
+  }
+
+  @override
+  String get badgeNewLabel => 'NEW';
+
+  @override
+  String get badgeDiligent => '記録マメ';
+
+  @override
+  String get badgeDiligentDesc => '今月記録した日数';
+
+  @override
+  String get badgeStreak => '連続記録';
+
+  @override
+  String get badgeStreakDesc => '連続で記録した日数';
+
+  @override
+  String get badgeThrifty => '前月より節約';
+
+  @override
+  String get badgeThriftyDesc => '前月の同じ日までより少ない支出';
+
+  @override
+  String get badgeBudgetKeeper => '予算キーパー';
+
+  @override
+  String get badgeBudgetKeeperDesc => '予算内に収めた連続月数';
+
+  @override
+  String get badgeSaver => '貯金上手';
+
+  @override
+  String get badgeSaverDesc => '収入が支出を上回った連続月数';
+
+  @override
+  String badgeDays(int count) {
+    return '$count日';
+  }
+
+  @override
+  String badgeMonths(int count) {
+    return '$countか月';
+  }
+
+  @override
+  String badgePercent(int count) {
+    return '$count%';
+  }
+
+  @override
+  String badgeProgress(String current, String target, String tier) {
+    return '$tierまで $current / $target';
+  }
+
+  @override
+  String badgeMaxed(String current) {
+    return '$current · 最高ランク！';
+  }
+
+  @override
+  String get tierNone => '未獲得';
+
+  @override
+  String get tierBronze => 'ブロンズ';
+
+  @override
+  String get tierSilver => 'シルバー';
+
+  @override
+  String get tierGold => 'ゴールド';
 }

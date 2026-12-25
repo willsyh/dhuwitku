@@ -3,6 +3,7 @@ enum DashboardSection {
   assistant,
   balance,
   quickActions,
+  badges,
   budgetAlerts,
   shared,
   monthlySummary,

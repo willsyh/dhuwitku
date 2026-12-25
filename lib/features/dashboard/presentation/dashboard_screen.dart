@@ -10,6 +10,8 @@ import '../../../core/utils/async_utils.dart';
 import '../../../core/utils/formatters.dart';
 import '../../../core/utils/messenger.dart';
 import '../../../core/widgets/common_widgets.dart';
+import '../../badges/presentation/badge_providers.dart';
+import '../../badges/presentation/badges_screen.dart';
 import '../../budgets/domain/budget_calculator.dart';
 import '../../budgets/presentation/budget_progress.dart';
 import '../../assistant/presentation/cloud_mascot.dart';
@@ -128,6 +130,9 @@ class DashboardScreen extends ConsumerWidget {
         return _BalanceCard(summary: d, money: money, festive: festive);
       case DashboardSection.quickActions:
         return _QuickActions();
+      case DashboardSection.badges:
+        final report = ref.watch(badgeReportProvider).value;
+        return report == null ? null : BadgesSummaryCard(report: report);
       case DashboardSection.budgetAlerts:
         if (d.budgetAlerts.isEmpty) return null;
         return Column(

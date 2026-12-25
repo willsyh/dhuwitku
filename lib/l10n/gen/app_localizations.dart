@@ -3185,6 +3185,246 @@ abstract class AppLocalizations {
   /// In id, this message translates to:
   /// **'File patungan \"{name}\". Buka di Dhuwitku: Pengaturan > Patungan > Buka file dari teman.'**
   String sharedShareText(String name);
+
+  /// No description provided for @badgesTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Badge & Level'**
+  String get badgesTitle;
+
+  /// No description provided for @levelThisMonth.
+  ///
+  /// In id, this message translates to:
+  /// **'Level pengeluaran bulan ini'**
+  String get levelThisMonth;
+
+  /// No description provided for @levelIrit.
+  ///
+  /// In id, this message translates to:
+  /// **'Irit'**
+  String get levelIrit;
+
+  /// No description provided for @levelSantai.
+  ///
+  /// In id, this message translates to:
+  /// **'Santai'**
+  String get levelSantai;
+
+  /// No description provided for @levelRoyal.
+  ///
+  /// In id, this message translates to:
+  /// **'Royal'**
+  String get levelRoyal;
+
+  /// No description provided for @levelSultan.
+  ///
+  /// In id, this message translates to:
+  /// **'Sultan'**
+  String get levelSultan;
+
+  /// No description provided for @levelIritDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Pengeluaran masih di bawah separuh patokan. Mantap!'**
+  String get levelIritDesc;
+
+  /// No description provided for @levelSantaiDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Pengeluaran masih wajar dan aman.'**
+  String get levelSantaiDesc;
+
+  /// No description provided for @levelRoyalDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Sudah mendekati patokan, mulai rem sedikit.'**
+  String get levelRoyalDesc;
+
+  /// No description provided for @levelSultanDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Pengeluaran sudah melewati patokan bulan ini.'**
+  String get levelSultanDesc;
+
+  /// No description provided for @levelVsBudget.
+  ///
+  /// In id, this message translates to:
+  /// **'{percent}% dari anggaran bulanan {amount}'**
+  String levelVsBudget(int percent, String amount);
+
+  /// No description provided for @levelVsAverage.
+  ///
+  /// In id, this message translates to:
+  /// **'{percent}% dari rata-rata 3 bulan terakhir {amount}'**
+  String levelVsAverage(int percent, String amount);
+
+  /// No description provided for @levelUntilNext.
+  ///
+  /// In id, this message translates to:
+  /// **'{amount} lagi sebelum naik ke {level}'**
+  String levelUntilNext(String amount, String level);
+
+  /// No description provided for @levelTop.
+  ///
+  /// In id, this message translates to:
+  /// **'Sudah di level tertinggi bulan ini'**
+  String get levelTop;
+
+  /// No description provided for @levelNoBaseline.
+  ///
+  /// In id, this message translates to:
+  /// **'Pasang anggaran bulanan atau catat pengeluaran minimal sebulan untuk melihat level kamu.'**
+  String get levelNoBaseline;
+
+  /// No description provided for @levelNoBaselineShort.
+  ///
+  /// In id, this message translates to:
+  /// **'Muncul setelah ada anggaran atau data sebulan'**
+  String get levelNoBaselineShort;
+
+  /// No description provided for @levelNote.
+  ///
+  /// In id, this message translates to:
+  /// **'Level hanya gambaran, bukan target. Makin rendah, makin hemat.'**
+  String get levelNote;
+
+  /// No description provided for @habitBadges.
+  ///
+  /// In id, this message translates to:
+  /// **'Badge Kebiasaan'**
+  String get habitBadges;
+
+  /// No description provided for @badgesEarnedCount.
+  ///
+  /// In id, this message translates to:
+  /// **'{count} dari {total} badge sudah didapat'**
+  String badgesEarnedCount(int count, int total);
+
+  /// No description provided for @badgesNew.
+  ///
+  /// In id, this message translates to:
+  /// **'{count} baru'**
+  String badgesNew(int count);
+
+  /// No description provided for @badgeNewLabel.
+  ///
+  /// In id, this message translates to:
+  /// **'Baru'**
+  String get badgeNewLabel;
+
+  /// No description provided for @badgeDiligent.
+  ///
+  /// In id, this message translates to:
+  /// **'Rajin Mencatat'**
+  String get badgeDiligent;
+
+  /// No description provided for @badgeDiligentDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Hari dengan catatan di bulan ini'**
+  String get badgeDiligentDesc;
+
+  /// No description provided for @badgeStreak.
+  ///
+  /// In id, this message translates to:
+  /// **'Beruntun'**
+  String get badgeStreak;
+
+  /// No description provided for @badgeStreakDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Hari berturut-turut mencatat'**
+  String get badgeStreakDesc;
+
+  /// No description provided for @badgeThrifty.
+  ///
+  /// In id, this message translates to:
+  /// **'Lebih Hemat'**
+  String get badgeThrifty;
+
+  /// No description provided for @badgeThriftyDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Lebih sedikit dari bulan lalu sampai tanggal yang sama'**
+  String get badgeThriftyDesc;
+
+  /// No description provided for @badgeBudgetKeeper.
+  ///
+  /// In id, this message translates to:
+  /// **'Taat Anggaran'**
+  String get badgeBudgetKeeper;
+
+  /// No description provided for @badgeBudgetKeeperDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Bulan berturut-turut tidak melewati anggaran'**
+  String get badgeBudgetKeeperDesc;
+
+  /// No description provided for @badgeSaver.
+  ///
+  /// In id, this message translates to:
+  /// **'Penabung'**
+  String get badgeSaver;
+
+  /// No description provided for @badgeSaverDesc.
+  ///
+  /// In id, this message translates to:
+  /// **'Bulan berturut-turut pemasukan lebih besar dari pengeluaran'**
+  String get badgeSaverDesc;
+
+  /// No description provided for @badgeDays.
+  ///
+  /// In id, this message translates to:
+  /// **'{count} hari'**
+  String badgeDays(int count);
+
+  /// No description provided for @badgeMonths.
+  ///
+  /// In id, this message translates to:
+  /// **'{count} bulan'**
+  String badgeMonths(int count);
+
+  /// No description provided for @badgePercent.
+  ///
+  /// In id, this message translates to:
+  /// **'{count}%'**
+  String badgePercent(int count);
+
+  /// No description provided for @badgeProgress.
+  ///
+  /// In id, this message translates to:
+  /// **'{current} dari {target} menuju {tier}'**
+  String badgeProgress(String current, String target, String tier);
+
+  /// No description provided for @badgeMaxed.
+  ///
+  /// In id, this message translates to:
+  /// **'{current} · tingkat tertinggi!'**
+  String badgeMaxed(String current);
+
+  /// No description provided for @tierNone.
+  ///
+  /// In id, this message translates to:
+  /// **'Belum didapat'**
+  String get tierNone;
+
+  /// No description provided for @tierBronze.
+  ///
+  /// In id, this message translates to:
+  /// **'Perunggu'**
+  String get tierBronze;
+
+  /// No description provided for @tierSilver.
+  ///
+  /// In id, this message translates to:
+  /// **'Perak'**
+  String get tierSilver;
+
+  /// No description provided for @tierGold.
+  ///
+  /// In id, this message translates to:
+  /// **'Emas'**
+  String get tierGold;
 }
 
 class _AppLocalizationsDelegate

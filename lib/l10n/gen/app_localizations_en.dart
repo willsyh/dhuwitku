@@ -1829,4 +1829,149 @@ class AppLocalizationsEn extends AppLocalizations {
   String sharedShareText(String name) {
     return 'Shared group file \"$name\". Open it in Dhuwitku: Settings > Split Bills > Open file from a friend.';
   }
+
+  @override
+  String get badgesTitle => 'Badges & Level';
+
+  @override
+  String get levelThisMonth => 'This month\'s spending level';
+
+  @override
+  String get levelIrit => 'Frugal';
+
+  @override
+  String get levelSantai => 'Easygoing';
+
+  @override
+  String get levelRoyal => 'Lavish';
+
+  @override
+  String get levelSultan => 'Big Spender';
+
+  @override
+  String get levelIritDesc => 'Spending is under half of your usual. Nice!';
+
+  @override
+  String get levelSantaiDesc => 'Spending is reasonable and on track.';
+
+  @override
+  String get levelRoyalDesc =>
+      'Close to your usual amount. Time to slow down a little.';
+
+  @override
+  String get levelSultanDesc =>
+      'Spending has gone past your usual amount this month.';
+
+  @override
+  String levelVsBudget(int percent, String amount) {
+    return '$percent% of your monthly budget of $amount';
+  }
+
+  @override
+  String levelVsAverage(int percent, String amount) {
+    return '$percent% of your 3-month average of $amount';
+  }
+
+  @override
+  String levelUntilNext(String amount, String level) {
+    return '$amount more until $level';
+  }
+
+  @override
+  String get levelTop => 'Already at the top level this month';
+
+  @override
+  String get levelNoBaseline =>
+      'Set a monthly budget or record at least a month of spending to see your level.';
+
+  @override
+  String get levelNoBaselineShort =>
+      'Shows once there is a budget or a month of data';
+
+  @override
+  String get levelNote =>
+      'The level is just a picture, not a goal. Lower means thriftier.';
+
+  @override
+  String get habitBadges => 'Habit Badges';
+
+  @override
+  String badgesEarnedCount(int count, int total) {
+    return '$count of $total badges earned';
+  }
+
+  @override
+  String badgesNew(int count) {
+    return '$count new';
+  }
+
+  @override
+  String get badgeNewLabel => 'New';
+
+  @override
+  String get badgeDiligent => 'Diligent Recorder';
+
+  @override
+  String get badgeDiligentDesc => 'Days with records this month';
+
+  @override
+  String get badgeStreak => 'On a Streak';
+
+  @override
+  String get badgeStreakDesc => 'Days in a row with records';
+
+  @override
+  String get badgeThrifty => 'Thriftier';
+
+  @override
+  String get badgeThriftyDesc => 'Less than last month up to the same date';
+
+  @override
+  String get badgeBudgetKeeper => 'Budget Keeper';
+
+  @override
+  String get badgeBudgetKeeperDesc => 'Months in a row within budget';
+
+  @override
+  String get badgeSaver => 'Saver';
+
+  @override
+  String get badgeSaverDesc => 'Months in a row earning more than spending';
+
+  @override
+  String badgeDays(int count) {
+    return '$count days';
+  }
+
+  @override
+  String badgeMonths(int count) {
+    return '$count months';
+  }
+
+  @override
+  String badgePercent(int count) {
+    return '$count%';
+  }
+
+  @override
+  String badgeProgress(String current, String target, String tier) {
+    return '$current of $target for $tier';
+  }
+
+  @override
+  String badgeMaxed(String current) {
+    return '$current · top tier!';
+  }
+
+  @override
+  String get tierNone => 'Not yet';
+
+  @override
+  String get tierBronze => 'Bronze';
+
+  @override
+  String get tierSilver => 'Silver';
+
+  @override
+  String get tierGold => 'Gold';
 }

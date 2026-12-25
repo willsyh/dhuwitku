@@ -1735,4 +1735,144 @@ class AppLocalizationsZh extends AppLocalizations {
   String sharedShareText(String name) {
     return '分摊群组文件“$name”。请在 Dhuwitku 中打开：设置 > 分摊账单 > 打开朋友的文件。';
   }
+
+  @override
+  String get badgesTitle => '徽章与等级';
+
+  @override
+  String get levelThisMonth => '本月支出等级';
+
+  @override
+  String get levelIrit => '节俭';
+
+  @override
+  String get levelSantai => '悠闲';
+
+  @override
+  String get levelRoyal => '阔气';
+
+  @override
+  String get levelSultan => '土豪';
+
+  @override
+  String get levelIritDesc => '支出还不到平时的一半，真棒！';
+
+  @override
+  String get levelSantaiDesc => '支出合理，一切正常。';
+
+  @override
+  String get levelRoyalDesc => '快到平时的额度了，稍微收敛一点。';
+
+  @override
+  String get levelSultanDesc => '本月支出已超过平时的额度。';
+
+  @override
+  String levelVsBudget(int percent, String amount) {
+    return '占每月预算 $amount 的 $percent%';
+  }
+
+  @override
+  String levelVsAverage(int percent, String amount) {
+    return '占近 3 个月平均 $amount 的 $percent%';
+  }
+
+  @override
+  String levelUntilNext(String amount, String level) {
+    return '再花 $amount 升至$level';
+  }
+
+  @override
+  String get levelTop => '本月已达到最高等级';
+
+  @override
+  String get levelNoBaseline => '设置每月预算或记录至少一个月的支出后即可查看等级。';
+
+  @override
+  String get levelNoBaselineShort => '设置预算或有一个月数据后显示';
+
+  @override
+  String get levelNote => '等级只是参考，不是目标。越低越省钱。';
+
+  @override
+  String get habitBadges => '习惯徽章';
+
+  @override
+  String badgesEarnedCount(int count, int total) {
+    return '已获得 $count/$total 个徽章';
+  }
+
+  @override
+  String badgesNew(int count) {
+    return '$count 个新徽章';
+  }
+
+  @override
+  String get badgeNewLabel => '新';
+
+  @override
+  String get badgeDiligent => '记账勤快';
+
+  @override
+  String get badgeDiligentDesc => '本月有记录的天数';
+
+  @override
+  String get badgeStreak => '连续记账';
+
+  @override
+  String get badgeStreakDesc => '连续记账的天数';
+
+  @override
+  String get badgeThrifty => '更省钱';
+
+  @override
+  String get badgeThriftyDesc => '比上月同期花得少';
+
+  @override
+  String get badgeBudgetKeeper => '预算达人';
+
+  @override
+  String get badgeBudgetKeeperDesc => '连续未超预算的月数';
+
+  @override
+  String get badgeSaver => '储蓄能手';
+
+  @override
+  String get badgeSaverDesc => '连续收入大于支出的月数';
+
+  @override
+  String badgeDays(int count) {
+    return '$count 天';
+  }
+
+  @override
+  String badgeMonths(int count) {
+    return '$count 个月';
+  }
+
+  @override
+  String badgePercent(int count) {
+    return '$count%';
+  }
+
+  @override
+  String badgeProgress(String current, String target, String tier) {
+    return '$current/$target，距$tier';
+  }
+
+  @override
+  String badgeMaxed(String current) {
+    return '$current · 最高级！';
+  }
+
+  @override
+  String get tierNone => '未获得';
+
+  @override
+  String get tierBronze => '铜';
+
+  @override
+  String get tierSilver => '银';
+
+  @override
+  String get tierGold => '金';
 }

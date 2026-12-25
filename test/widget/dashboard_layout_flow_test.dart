@@ -109,7 +109,7 @@ void main() {
   testWidgets('hiding everything leaves a way back to the layout screen', (tester) async {
     await pumpApp(tester, prefs: {
       'dashboard_layout':
-          '-assistant,-balance,-quickActions,-budgetAlerts,-shared,-monthlySummary,-recent',
+          '-assistant,-balance,-quickActions,-badges,-budgetAlerts,-shared,-monthlySummary,-recent',
     });
     expect(find.text('Semua bagian Beranda disembunyikan'), findsOneWidget);
     await tester.tap(find.text('Atur Tata Letak Beranda'));

@@ -1746,4 +1746,144 @@ class AppLocalizationsKo extends AppLocalizations {
   String sharedShareText(String name) {
     return '\"$name\" 그룹 파일입니다. Dhuwitku에서 여세요: 설정 > 더치페이 > 친구의 파일 열기.';
   }
+
+  @override
+  String get badgesTitle => '배지 & 레벨';
+
+  @override
+  String get levelThisMonth => '이번 달 지출 레벨';
+
+  @override
+  String get levelIrit => '알뜰';
+
+  @override
+  String get levelSantai => '여유';
+
+  @override
+  String get levelRoyal => '럭셔리';
+
+  @override
+  String get levelSultan => '재벌';
+
+  @override
+  String get levelIritDesc => '지출이 평소의 절반도 안 돼요. 멋져요!';
+
+  @override
+  String get levelSantaiDesc => '지출이 적당하고 안정적이에요.';
+
+  @override
+  String get levelRoyalDesc => '평소 금액에 가까워졌어요. 조금 줄여 보세요.';
+
+  @override
+  String get levelSultanDesc => '이번 달 지출이 평소 금액을 넘었어요.';
+
+  @override
+  String levelVsBudget(int percent, String amount) {
+    return '월 예산 $amount의 $percent%';
+  }
+
+  @override
+  String levelVsAverage(int percent, String amount) {
+    return '최근 3개월 평균 $amount의 $percent%';
+  }
+
+  @override
+  String levelUntilNext(String amount, String level) {
+    return '$amount 더 쓰면 $level';
+  }
+
+  @override
+  String get levelTop => '이번 달 이미 최고 레벨이에요';
+
+  @override
+  String get levelNoBaseline => '월 예산을 설정하거나 한 달 이상 지출을 기록하면 레벨이 표시돼요.';
+
+  @override
+  String get levelNoBaselineShort => '예산이나 한 달치 기록이 있으면 표시돼요';
+
+  @override
+  String get levelNote => '레벨은 참고용이지 목표가 아니에요. 낮을수록 알뜰해요.';
+
+  @override
+  String get habitBadges => '습관 배지';
+
+  @override
+  String badgesEarnedCount(int count, int total) {
+    return '배지 $total개 중 $count개 획득';
+  }
+
+  @override
+  String badgesNew(int count) {
+    return '새 배지 $count';
+  }
+
+  @override
+  String get badgeNewLabel => 'NEW';
+
+  @override
+  String get badgeDiligent => '꼼꼼 기록왕';
+
+  @override
+  String get badgeDiligentDesc => '이번 달 기록한 날';
+
+  @override
+  String get badgeStreak => '연속 기록';
+
+  @override
+  String get badgeStreakDesc => '연속으로 기록한 날';
+
+  @override
+  String get badgeThrifty => '더 알뜰하게';
+
+  @override
+  String get badgeThriftyDesc => '지난달 같은 날짜까지보다 적은 지출';
+
+  @override
+  String get badgeBudgetKeeper => '예산 지킴이';
+
+  @override
+  String get badgeBudgetKeeperDesc => '예산을 지킨 연속 개월 수';
+
+  @override
+  String get badgeSaver => '저축왕';
+
+  @override
+  String get badgeSaverDesc => '수입이 지출보다 많았던 연속 개월 수';
+
+  @override
+  String badgeDays(int count) {
+    return '$count일';
+  }
+
+  @override
+  String badgeMonths(int count) {
+    return '$count개월';
+  }
+
+  @override
+  String badgePercent(int count) {
+    return '$count%';
+  }
+
+  @override
+  String badgeProgress(String current, String target, String tier) {
+    return '$tier까지 $current / $target';
+  }
+
+  @override
+  String badgeMaxed(String current) {
+    return '$current · 최고 등급!';
+  }
+
+  @override
+  String get tierNone => '미획득';
+
+  @override
+  String get tierBronze => '브론즈';
+
+  @override
+  String get tierSilver => '실버';
+
+  @override
+  String get tierGold => '골드';
 }
