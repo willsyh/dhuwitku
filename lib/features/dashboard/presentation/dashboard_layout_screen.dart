@@ -12,6 +12,7 @@ extension DashboardSectionText on DashboardSection {
         DashboardSection.balance => l.sectionBalance,
         DashboardSection.quickActions => l.sectionQuickActions,
         DashboardSection.budgetAlerts => l.dashBudgetAlerts,
+        DashboardSection.shared => l.sharedTitle,
         DashboardSection.monthlySummary => l.dashMonthlySummary,
         DashboardSection.recent => l.dashRecent,
       };
@@ -19,6 +20,7 @@ extension DashboardSectionText on DashboardSection {
   /// Extra line for sections that aren't always on screen.
   String? hint(AppLocalizations l) => switch (this) {
         DashboardSection.budgetAlerts => l.sectionBudgetAlertsHint,
+        DashboardSection.shared => l.sectionSharedHint,
         _ => null,
       };
 
@@ -27,6 +29,7 @@ extension DashboardSectionText on DashboardSection {
         DashboardSection.balance => Icons.account_balance_wallet_outlined,
         DashboardSection.quickActions => Icons.touch_app_outlined,
         DashboardSection.budgetAlerts => Icons.notifications_active_outlined,
+        DashboardSection.shared => Icons.groups_outlined,
         DashboardSection.monthlySummary => Icons.bar_chart_rounded,
         DashboardSection.recent => Icons.receipt_long_outlined,
       };

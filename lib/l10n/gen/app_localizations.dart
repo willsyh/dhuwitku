@@ -2669,6 +2669,522 @@ abstract class AppLocalizations {
   /// In id, this message translates to:
   /// **'Sebentar lagi siap!'**
   String get splashStatus4;
+
+  /// No description provided for @sharedTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Patungan'**
+  String get sharedTitle;
+
+  /// No description provided for @sharedSubtitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Bagi pengeluaran bersama teman kos'**
+  String get sharedSubtitle;
+
+  /// No description provided for @sharedNewGroup.
+  ///
+  /// In id, this message translates to:
+  /// **'Grup baru'**
+  String get sharedNewGroup;
+
+  /// No description provided for @sharedImportFile.
+  ///
+  /// In id, this message translates to:
+  /// **'Buka file dari teman'**
+  String get sharedImportFile;
+
+  /// No description provided for @sharedJoinFromFile.
+  ///
+  /// In id, this message translates to:
+  /// **'Gabung dari file teman'**
+  String get sharedJoinFromFile;
+
+  /// No description provided for @sharedEmptyTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Belum ada grup patungan'**
+  String get sharedEmptyTitle;
+
+  /// No description provided for @sharedEmptyMessage.
+  ///
+  /// In id, this message translates to:
+  /// **'Catat pengeluaran bersama, misalnya listrik, wifi, atau galon, dan lihat siapa yang perlu bayar ke siapa.'**
+  String get sharedEmptyMessage;
+
+  /// No description provided for @sharedHowTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Cara kerjanya'**
+  String get sharedHowTitle;
+
+  /// No description provided for @sharedHow1.
+  ///
+  /// In id, this message translates to:
+  /// **'Buat grup dan tulis nama kamu serta teman kos.'**
+  String get sharedHow1;
+
+  /// No description provided for @sharedHow2.
+  ///
+  /// In id, this message translates to:
+  /// **'Catat setiap pengeluaran bersama: siapa yang bayar dan dibagi ke siapa.'**
+  String get sharedHow2;
+
+  /// No description provided for @sharedHow3.
+  ///
+  /// In id, this message translates to:
+  /// **'Kirim file grup ke teman (misalnya lewat WhatsApp). Teman membukanya di Dhuwitku, jadi kalian melihat catatan yang sama.'**
+  String get sharedHow3;
+
+  /// No description provided for @sharedGroupName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama grup'**
+  String get sharedGroupName;
+
+  /// No description provided for @sharedGroupNameHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Misalnya Kos Melati'**
+  String get sharedGroupNameHint;
+
+  /// No description provided for @sharedYourName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama kamu'**
+  String get sharedYourName;
+
+  /// No description provided for @sharedFriendName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama teman {number}'**
+  String sharedFriendName(int number);
+
+  /// No description provided for @sharedAddMember.
+  ///
+  /// In id, this message translates to:
+  /// **'Tambah anggota'**
+  String get sharedAddMember;
+
+  /// No description provided for @sharedMemberName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama anggota'**
+  String get sharedMemberName;
+
+  /// No description provided for @sharedCreate.
+  ///
+  /// In id, this message translates to:
+  /// **'Buat grup'**
+  String get sharedCreate;
+
+  /// No description provided for @sharedGroupCreated.
+  ///
+  /// In id, this message translates to:
+  /// **'Grup dibuat'**
+  String get sharedGroupCreated;
+
+  /// No description provided for @sharedYou.
+  ///
+  /// In id, this message translates to:
+  /// **'Kamu'**
+  String get sharedYou;
+
+  /// No description provided for @sharedMemberMe.
+  ///
+  /// In id, this message translates to:
+  /// **'{name} (kamu)'**
+  String sharedMemberMe(String name);
+
+  /// No description provided for @sharedYouOwe.
+  ///
+  /// In id, this message translates to:
+  /// **'Kamu perlu bayar {amount} ke {name}'**
+  String sharedYouOwe(String amount, String name);
+
+  /// No description provided for @sharedOwesYou.
+  ///
+  /// In id, this message translates to:
+  /// **'{name} perlu bayar {amount} ke kamu'**
+  String sharedOwesYou(String name, String amount);
+
+  /// No description provided for @sharedOwes.
+  ///
+  /// In id, this message translates to:
+  /// **'{from} perlu bayar {amount} ke {to}'**
+  String sharedOwes(String from, String amount, String to);
+
+  /// No description provided for @sharedStatusOwed.
+  ///
+  /// In id, this message translates to:
+  /// **'Kamu akan menerima {amount}'**
+  String sharedStatusOwed(String amount);
+
+  /// No description provided for @sharedStatusOwe.
+  ///
+  /// In id, this message translates to:
+  /// **'Kamu perlu bayar {amount}'**
+  String sharedStatusOwe(String amount);
+
+  /// No description provided for @sharedStatusSettled.
+  ///
+  /// In id, this message translates to:
+  /// **'Semua lunas'**
+  String get sharedStatusSettled;
+
+  /// No description provided for @sharedSettledShort.
+  ///
+  /// In id, this message translates to:
+  /// **'Lunas'**
+  String get sharedSettledShort;
+
+  /// No description provided for @sharedWhoPaysWhom.
+  ///
+  /// In id, this message translates to:
+  /// **'Siapa bayar ke siapa'**
+  String get sharedWhoPaysWhom;
+
+  /// No description provided for @sharedAllSettled.
+  ///
+  /// In id, this message translates to:
+  /// **'Semua sudah lunas. Tidak ada yang perlu dibayar.'**
+  String get sharedAllSettled;
+
+  /// No description provided for @sharedSettle.
+  ///
+  /// In id, this message translates to:
+  /// **'Lunasi'**
+  String get sharedSettle;
+
+  /// No description provided for @sharedSettleTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Catat pelunasan'**
+  String get sharedSettleTitle;
+
+  /// No description provided for @sharedSettlePartialHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Ubah jumlahnya kalau baru dibayar sebagian.'**
+  String get sharedSettlePartialHint;
+
+  /// No description provided for @sharedSettled.
+  ///
+  /// In id, this message translates to:
+  /// **'Pelunasan dicatat'**
+  String get sharedSettled;
+
+  /// No description provided for @sharedSettlementTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'{from} membayar {to}'**
+  String sharedSettlementTitle(String from, String to);
+
+  /// No description provided for @sharedSyncHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Teman hanya melihat catatan baru setelah kamu mengirim file grup ini.'**
+  String get sharedSyncHint;
+
+  /// No description provided for @sharedSend.
+  ///
+  /// In id, this message translates to:
+  /// **'Kirim'**
+  String get sharedSend;
+
+  /// No description provided for @sharedSendFile.
+  ///
+  /// In id, this message translates to:
+  /// **'Kirim ke teman'**
+  String get sharedSendFile;
+
+  /// No description provided for @sharedFileSaved.
+  ///
+  /// In id, this message translates to:
+  /// **'File grup disimpan. Kirim file ini ke teman kamu.'**
+  String get sharedFileSaved;
+
+  /// No description provided for @sharedJoined.
+  ///
+  /// In id, this message translates to:
+  /// **'Bergabung ke grup {name}'**
+  String sharedJoined(String name);
+
+  /// No description provided for @sharedImported.
+  ///
+  /// In id, this message translates to:
+  /// **'{count} perubahan dari teman digabungkan'**
+  String sharedImported(int count);
+
+  /// No description provided for @sharedUpToDate.
+  ///
+  /// In id, this message translates to:
+  /// **'Sudah sama, tidak ada catatan baru'**
+  String get sharedUpToDate;
+
+  /// No description provided for @sharedWhoAreYou.
+  ///
+  /// In id, this message translates to:
+  /// **'Kamu yang mana?'**
+  String get sharedWhoAreYou;
+
+  /// No description provided for @sharedWhoAreYouHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Grup \"{name}\" baru ada di HP ini. Pilih nama kamu.'**
+  String sharedWhoAreYouHint(String name);
+
+  /// No description provided for @sharedMembers.
+  ///
+  /// In id, this message translates to:
+  /// **'Anggota'**
+  String get sharedMembers;
+
+  /// No description provided for @sharedPaidShare.
+  ///
+  /// In id, this message translates to:
+  /// **'Bayar {paid} · Bagian {share}'**
+  String sharedPaidShare(String paid, String share);
+
+  /// No description provided for @sharedHistory.
+  ///
+  /// In id, this message translates to:
+  /// **'Riwayat'**
+  String get sharedHistory;
+
+  /// No description provided for @sharedNoEntries.
+  ///
+  /// In id, this message translates to:
+  /// **'Belum ada catatan'**
+  String get sharedNoEntries;
+
+  /// No description provided for @sharedNoEntriesHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Tekan \"Catat patungan\" setiap ada yang membayar untuk bersama.'**
+  String get sharedNoEntriesHint;
+
+  /// No description provided for @sharedAddExpense.
+  ///
+  /// In id, this message translates to:
+  /// **'Catat patungan'**
+  String get sharedAddExpense;
+
+  /// No description provided for @sharedEditExpense.
+  ///
+  /// In id, this message translates to:
+  /// **'Ubah patungan'**
+  String get sharedEditExpense;
+
+  /// No description provided for @sharedExpenseTitle.
+  ///
+  /// In id, this message translates to:
+  /// **'Untuk apa'**
+  String get sharedExpenseTitle;
+
+  /// No description provided for @sharedExpenseTitleHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Listrik, wifi, galon...'**
+  String get sharedExpenseTitleHint;
+
+  /// No description provided for @sharedUntitled.
+  ///
+  /// In id, this message translates to:
+  /// **'Patungan'**
+  String get sharedUntitled;
+
+  /// No description provided for @sharedPaidBy.
+  ///
+  /// In id, this message translates to:
+  /// **'Dibayar {name}'**
+  String sharedPaidBy(String name);
+
+  /// No description provided for @sharedPaidByLabel.
+  ///
+  /// In id, this message translates to:
+  /// **'Dibayar oleh'**
+  String get sharedPaidByLabel;
+
+  /// No description provided for @sharedSplit.
+  ///
+  /// In id, this message translates to:
+  /// **'Dibagi ke'**
+  String get sharedSplit;
+
+  /// No description provided for @sharedSplitEqual.
+  ///
+  /// In id, this message translates to:
+  /// **'Rata'**
+  String get sharedSplitEqual;
+
+  /// No description provided for @sharedSplitCustom.
+  ///
+  /// In id, this message translates to:
+  /// **'Nominal'**
+  String get sharedSplitCustom;
+
+  /// No description provided for @sharedPerPerson.
+  ///
+  /// In id, this message translates to:
+  /// **'{amount} per orang'**
+  String sharedPerPerson(String amount);
+
+  /// No description provided for @sharedSplitBalanced.
+  ///
+  /// In id, this message translates to:
+  /// **'Pembagian sudah pas'**
+  String get sharedSplitBalanced;
+
+  /// No description provided for @sharedSplitLeft.
+  ///
+  /// In id, this message translates to:
+  /// **'Selisih dengan total: {amount}'**
+  String sharedSplitLeft(String amount);
+
+  /// No description provided for @sharedYourShare.
+  ///
+  /// In id, this message translates to:
+  /// **'Bagianmu {amount}'**
+  String sharedYourShare(String amount);
+
+  /// No description provided for @sharedRecordedBy.
+  ///
+  /// In id, this message translates to:
+  /// **'Dicatat oleh {name}'**
+  String sharedRecordedBy(String name);
+
+  /// No description provided for @sharedEntrySaved.
+  ///
+  /// In id, this message translates to:
+  /// **'Patungan disimpan'**
+  String get sharedEntrySaved;
+
+  /// No description provided for @sharedEntryDeleted.
+  ///
+  /// In id, this message translates to:
+  /// **'Catatan dihapus'**
+  String get sharedEntryDeleted;
+
+  /// No description provided for @sharedDeleteEntryQ.
+  ///
+  /// In id, this message translates to:
+  /// **'Hapus catatan ini?'**
+  String get sharedDeleteEntryQ;
+
+  /// No description provided for @sharedDeleteEntryBody.
+  ///
+  /// In id, this message translates to:
+  /// **'Penghapusan ikut terkirim ke teman lewat file grup berikutnya.'**
+  String get sharedDeleteEntryBody;
+
+  /// No description provided for @sharedDeleteGroup.
+  ///
+  /// In id, this message translates to:
+  /// **'Hapus grup dari HP ini'**
+  String get sharedDeleteGroup;
+
+  /// No description provided for @sharedDeleteGroupQ.
+  ///
+  /// In id, this message translates to:
+  /// **'Hapus grup {name}?'**
+  String sharedDeleteGroupQ(String name);
+
+  /// No description provided for @sharedDeleteGroupBody.
+  ///
+  /// In id, this message translates to:
+  /// **'Grup dan semua catatannya dihapus dari HP ini saja. Data di HP teman tidak berubah.'**
+  String get sharedDeleteGroupBody;
+
+  /// No description provided for @errSharedGroupName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama grup wajib diisi (maks. 40 karakter).'**
+  String get errSharedGroupName;
+
+  /// No description provided for @errSharedMemberName.
+  ///
+  /// In id, this message translates to:
+  /// **'Nama anggota wajib diisi (maks. 30 karakter).'**
+  String get errSharedMemberName;
+
+  /// No description provided for @errSharedNeedMembers.
+  ///
+  /// In id, this message translates to:
+  /// **'Isi minimal satu nama teman.'**
+  String get errSharedNeedMembers;
+
+  /// No description provided for @errSharedTooManyMembers.
+  ///
+  /// In id, this message translates to:
+  /// **'Satu grup maksimal 20 orang.'**
+  String get errSharedTooManyMembers;
+
+  /// No description provided for @errSharedDuplicateName.
+  ///
+  /// In id, this message translates to:
+  /// **'Setiap anggota harus punya nama berbeda.'**
+  String get errSharedDuplicateName;
+
+  /// No description provided for @errSharedPickMembers.
+  ///
+  /// In id, this message translates to:
+  /// **'Pilih siapa saja yang ikut patungan.'**
+  String get errSharedPickMembers;
+
+  /// No description provided for @errSharedSplitMismatch.
+  ///
+  /// In id, this message translates to:
+  /// **'Jumlah pembagian harus sama dengan total.'**
+  String get errSharedSplitMismatch;
+
+  /// No description provided for @errSharedSettleSelf.
+  ///
+  /// In id, this message translates to:
+  /// **'Pelunasan harus antara dua orang yang berbeda.'**
+  String get errSharedSettleSelf;
+
+  /// No description provided for @errSharedPickYourself.
+  ///
+  /// In id, this message translates to:
+  /// **'Pilih nama kamu di grup ini.'**
+  String get errSharedPickYourself;
+
+  /// No description provided for @errSharedFileInvalid.
+  ///
+  /// In id, this message translates to:
+  /// **'Ini bukan file patungan Dhuwitku.'**
+  String get errSharedFileInvalid;
+
+  /// No description provided for @errSharedFileNewer.
+  ///
+  /// In id, this message translates to:
+  /// **'File ini dibuat versi Dhuwitku yang lebih baru. Perbarui aplikasi dulu.'**
+  String get errSharedFileNewer;
+
+  /// No description provided for @errSharedFileDamaged.
+  ///
+  /// In id, this message translates to:
+  /// **'File patungan rusak atau tidak lengkap.'**
+  String get errSharedFileDamaged;
+
+  /// No description provided for @sectionSharedHint.
+  ///
+  /// In id, this message translates to:
+  /// **'Muncul jika kamu punya grup patungan'**
+  String get sectionSharedHint;
+
+  /// No description provided for @sharedSaveFile.
+  ///
+  /// In id, this message translates to:
+  /// **'Simpan sebagai file'**
+  String get sharedSaveFile;
+
+  /// No description provided for @sharedShareText.
+  ///
+  /// In id, this message translates to:
+  /// **'File patungan \"{name}\". Buka di Dhuwitku: Pengaturan > Patungan > Buka file dari teman.'**
+  String sharedShareText(String name);
 }
 
 class _AppLocalizationsDelegate

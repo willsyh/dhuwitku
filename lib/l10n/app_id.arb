@@ -1007,5 +1007,242 @@
   "splashStatus1": "Mengumpulkan koin bintang...",
   "splashStatus2": "Awan sedang menabung...",
   "splashStatus3": "Menyiapkan dompetmu...",
-  "splashStatus4": "Sebentar lagi siap!"
+  "splashStatus4": "Sebentar lagi siap!",
+  "sharedTitle": "Patungan",
+  "sharedSubtitle": "Bagi pengeluaran bersama teman kos",
+  "sharedNewGroup": "Grup baru",
+  "sharedImportFile": "Buka file dari teman",
+  "sharedJoinFromFile": "Gabung dari file teman",
+  "sharedEmptyTitle": "Belum ada grup patungan",
+  "sharedEmptyMessage": "Catat pengeluaran bersama, misalnya listrik, wifi, atau galon, dan lihat siapa yang perlu bayar ke siapa.",
+  "sharedHowTitle": "Cara kerjanya",
+  "sharedHow1": "Buat grup dan tulis nama kamu serta teman kos.",
+  "sharedHow2": "Catat setiap pengeluaran bersama: siapa yang bayar dan dibagi ke siapa.",
+  "sharedHow3": "Kirim file grup ke teman (misalnya lewat WhatsApp). Teman membukanya di Dhuwitku, jadi kalian melihat catatan yang sama.",
+  "sharedGroupName": "Nama grup",
+  "sharedGroupNameHint": "Misalnya Kos Melati",
+  "sharedYourName": "Nama kamu",
+  "sharedFriendName": "Nama teman {number}",
+  "@sharedFriendName": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "sharedAddMember": "Tambah anggota",
+  "sharedMemberName": "Nama anggota",
+  "sharedCreate": "Buat grup",
+  "sharedGroupCreated": "Grup dibuat",
+  "sharedYou": "Kamu",
+  "sharedMemberMe": "{name} (kamu)",
+  "@sharedMemberMe": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedYouOwe": "Kamu perlu bayar {amount} ke {name}",
+  "@sharedYouOwe": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedOwesYou": "{name} perlu bayar {amount} ke kamu",
+  "@sharedOwesYou": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedOwes": "{from} perlu bayar {amount} ke {to}",
+  "@sharedOwes": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedStatusOwed": "Kamu akan menerima {amount}",
+  "@sharedStatusOwed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedStatusOwe": "Kamu perlu bayar {amount}",
+  "@sharedStatusOwe": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedStatusSettled": "Semua lunas",
+  "sharedSettledShort": "Lunas",
+  "sharedWhoPaysWhom": "Siapa bayar ke siapa",
+  "sharedAllSettled": "Semua sudah lunas. Tidak ada yang perlu dibayar.",
+  "sharedSettle": "Lunasi",
+  "sharedSettleTitle": "Catat pelunasan",
+  "sharedSettlePartialHint": "Ubah jumlahnya kalau baru dibayar sebagian.",
+  "sharedSettled": "Pelunasan dicatat",
+  "sharedSettlementTitle": "{from} membayar {to}",
+  "@sharedSettlementTitle": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedSyncHint": "Teman hanya melihat catatan baru setelah kamu mengirim file grup ini.",
+  "sharedSend": "Kirim",
+  "sharedSendFile": "Kirim ke teman",
+  "sharedFileSaved": "File grup disimpan. Kirim file ini ke teman kamu.",
+  "sharedJoined": "Bergabung ke grup {name}",
+  "@sharedJoined": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedImported": "{count} perubahan dari teman digabungkan",
+  "@sharedImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sharedUpToDate": "Sudah sama, tidak ada catatan baru",
+  "sharedWhoAreYou": "Kamu yang mana?",
+  "sharedWhoAreYouHint": "Grup \"{name}\" baru ada di HP ini. Pilih nama kamu.",
+  "@sharedWhoAreYouHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedMembers": "Anggota",
+  "sharedPaidShare": "Bayar {paid} · Bagian {share}",
+  "@sharedPaidShare": {
+    "placeholders": {
+      "paid": {
+        "type": "String"
+      },
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedHistory": "Riwayat",
+  "sharedNoEntries": "Belum ada catatan",
+  "sharedNoEntriesHint": "Tekan \"Catat patungan\" setiap ada yang membayar untuk bersama.",
+  "sharedAddExpense": "Catat patungan",
+  "sharedEditExpense": "Ubah patungan",
+  "sharedExpenseTitle": "Untuk apa",
+  "sharedExpenseTitleHint": "Listrik, wifi, galon...",
+  "sharedUntitled": "Patungan",
+  "sharedPaidBy": "Dibayar {name}",
+  "@sharedPaidBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedPaidByLabel": "Dibayar oleh",
+  "sharedSplit": "Dibagi ke",
+  "sharedSplitEqual": "Rata",
+  "sharedSplitCustom": "Nominal",
+  "sharedPerPerson": "{amount} per orang",
+  "@sharedPerPerson": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedSplitBalanced": "Pembagian sudah pas",
+  "sharedSplitLeft": "Selisih dengan total: {amount}",
+  "@sharedSplitLeft": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedYourShare": "Bagianmu {amount}",
+  "@sharedYourShare": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedRecordedBy": "Dicatat oleh {name}",
+  "@sharedRecordedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedEntrySaved": "Patungan disimpan",
+  "sharedEntryDeleted": "Catatan dihapus",
+  "sharedDeleteEntryQ": "Hapus catatan ini?",
+  "sharedDeleteEntryBody": "Penghapusan ikut terkirim ke teman lewat file grup berikutnya.",
+  "sharedDeleteGroup": "Hapus grup dari HP ini",
+  "sharedDeleteGroupQ": "Hapus grup {name}?",
+  "@sharedDeleteGroupQ": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedDeleteGroupBody": "Grup dan semua catatannya dihapus dari HP ini saja. Data di HP teman tidak berubah.",
+  "errSharedGroupName": "Nama grup wajib diisi (maks. 40 karakter).",
+  "errSharedMemberName": "Nama anggota wajib diisi (maks. 30 karakter).",
+  "errSharedNeedMembers": "Isi minimal satu nama teman.",
+  "errSharedTooManyMembers": "Satu grup maksimal 20 orang.",
+  "errSharedDuplicateName": "Setiap anggota harus punya nama berbeda.",
+  "errSharedPickMembers": "Pilih siapa saja yang ikut patungan.",
+  "errSharedSplitMismatch": "Jumlah pembagian harus sama dengan total.",
+  "errSharedSettleSelf": "Pelunasan harus antara dua orang yang berbeda.",
+  "errSharedPickYourself": "Pilih nama kamu di grup ini.",
+  "errSharedFileInvalid": "Ini bukan file patungan Dhuwitku.",
+  "errSharedFileNewer": "File ini dibuat versi Dhuwitku yang lebih baru. Perbarui aplikasi dulu.",
+  "errSharedFileDamaged": "File patungan rusak atau tidak lengkap.",
+  "sectionSharedHint": "Muncul jika kamu punya grup patungan",
+  "sharedSaveFile": "Simpan sebagai file",
+  "sharedShareText": "File patungan \"{name}\". Buka di Dhuwitku: Pengaturan > Patungan > Buka file dari teman.",
+  "@sharedShareText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
 }

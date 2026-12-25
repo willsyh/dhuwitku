@@ -374,6 +374,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   subtitle: '${currency.code} (${currency.symbol})', onTap: () => _chooseCurrency(currency)),
             ]),
             _Group(title: l.manage, children: [
+              _Item(Icons.groups_outlined, l.sharedTitle,
+                  subtitle: l.sharedSubtitle,
+                  onTap: () => Navigator.pushNamed(context, AppRoutes.shared)),
               _Item(Icons.category_outlined, l.category,
                   onTap: () => Navigator.pushNamed(context, AppRoutes.categories)),
               _Item(Icons.flag_outlined, l.budgets,

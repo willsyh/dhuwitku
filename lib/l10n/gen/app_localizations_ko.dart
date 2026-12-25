@@ -1447,4 +1447,303 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get splashStatus4 => '거의 다 됐어요!';
+
+  @override
+  String get sharedTitle => '더치페이';
+
+  @override
+  String get sharedSubtitle => '룸메이트와 비용 나누기';
+
+  @override
+  String get sharedNewGroup => '새 그룹';
+
+  @override
+  String get sharedImportFile => '친구의 파일 열기';
+
+  @override
+  String get sharedJoinFromFile => '친구의 파일로 참여';
+
+  @override
+  String get sharedEmptyTitle => '아직 그룹이 없습니다';
+
+  @override
+  String get sharedEmptyMessage =>
+      '전기, 와이파이, 생수 같은 공동 비용을 기록하고 누가 누구에게 갚아야 하는지 확인하세요.';
+
+  @override
+  String get sharedHowTitle => '사용 방법';
+
+  @override
+  String get sharedHow1 => '내 이름과 룸메이트 이름으로 그룹을 만드세요.';
+
+  @override
+  String get sharedHow2 => '공동 비용마다 누가 냈고 누구와 나누는지 기록하세요.';
+
+  @override
+  String get sharedHow3 =>
+      '그룹 파일을 친구에게 보내세요(메신저 등). 친구가 Dhuwitku에서 열면 같은 기록을 볼 수 있습니다.';
+
+  @override
+  String get sharedGroupName => '그룹 이름';
+
+  @override
+  String get sharedGroupNameHint => '예: 우리 집';
+
+  @override
+  String get sharedYourName => '내 이름';
+
+  @override
+  String sharedFriendName(int number) {
+    return '친구 $number';
+  }
+
+  @override
+  String get sharedAddMember => '멤버 추가';
+
+  @override
+  String get sharedMemberName => '멤버 이름';
+
+  @override
+  String get sharedCreate => '그룹 만들기';
+
+  @override
+  String get sharedGroupCreated => '그룹을 만들었습니다';
+
+  @override
+  String get sharedYou => '나';
+
+  @override
+  String sharedMemberMe(String name) {
+    return '$name (나)';
+  }
+
+  @override
+  String sharedYouOwe(String amount, String name) {
+    return '내가 $name에게 $amount 갚아야 함';
+  }
+
+  @override
+  String sharedOwesYou(String name, String amount) {
+    return '$name이(가) 나에게 $amount 갚아야 함';
+  }
+
+  @override
+  String sharedOwes(String from, String amount, String to) {
+    return '$from이(가) $to에게 $amount 갚아야 함';
+  }
+
+  @override
+  String sharedStatusOwed(String amount) {
+    return '$amount 받을 예정';
+  }
+
+  @override
+  String sharedStatusOwe(String amount) {
+    return '$amount 갚아야 함';
+  }
+
+  @override
+  String get sharedStatusSettled => '모두 정산됨';
+
+  @override
+  String get sharedSettledShort => '정산됨';
+
+  @override
+  String get sharedWhoPaysWhom => '누가 누구에게';
+
+  @override
+  String get sharedAllSettled => '모두 정산되었습니다. 갚을 금액이 없습니다.';
+
+  @override
+  String get sharedSettle => '정산';
+
+  @override
+  String get sharedSettleTitle => '정산 기록';
+
+  @override
+  String get sharedSettlePartialHint => '일부만 냈다면 금액을 바꾸세요.';
+
+  @override
+  String get sharedSettled => '정산을 기록했습니다';
+
+  @override
+  String sharedSettlementTitle(String from, String to) {
+    return '$from → $to 송금';
+  }
+
+  @override
+  String get sharedSyncHint => '이 그룹 파일을 보내야 친구도 새 기록을 볼 수 있습니다.';
+
+  @override
+  String get sharedSend => '보내기';
+
+  @override
+  String get sharedSendFile => '친구에게 보내기';
+
+  @override
+  String get sharedFileSaved => '그룹 파일을 저장했습니다. 친구에게 보내세요.';
+
+  @override
+  String sharedJoined(String name) {
+    return '$name에 참여했습니다';
+  }
+
+  @override
+  String sharedImported(int count) {
+    return '친구의 변경 사항 $count개를 합쳤습니다';
+  }
+
+  @override
+  String get sharedUpToDate => '이미 최신 상태입니다';
+
+  @override
+  String get sharedWhoAreYou => '어느 분이신가요?';
+
+  @override
+  String sharedWhoAreYouHint(String name) {
+    return '\"$name\" 그룹은 이 휴대폰에 처음입니다. 내 이름을 고르세요.';
+  }
+
+  @override
+  String get sharedMembers => '멤버';
+
+  @override
+  String sharedPaidShare(String paid, String share) {
+    return '낸 돈 $paid · 부담 $share';
+  }
+
+  @override
+  String get sharedHistory => '내역';
+
+  @override
+  String get sharedNoEntries => '아직 기록이 없습니다';
+
+  @override
+  String get sharedNoEntriesHint => '누군가 함께 쓸 비용을 냈다면 \"공동 비용 기록\"을 누르세요.';
+
+  @override
+  String get sharedAddExpense => '공동 비용 기록';
+
+  @override
+  String get sharedEditExpense => '공동 비용 수정';
+
+  @override
+  String get sharedExpenseTitle => '내용';
+
+  @override
+  String get sharedExpenseTitleHint => '전기, 와이파이, 생수...';
+
+  @override
+  String get sharedUntitled => '공동 비용';
+
+  @override
+  String sharedPaidBy(String name) {
+    return '$name 결제';
+  }
+
+  @override
+  String get sharedPaidByLabel => '낸 사람';
+
+  @override
+  String get sharedSplit => '나눌 사람';
+
+  @override
+  String get sharedSplitEqual => '균등';
+
+  @override
+  String get sharedSplitCustom => '금액 지정';
+
+  @override
+  String sharedPerPerson(String amount) {
+    return '1인당 $amount';
+  }
+
+  @override
+  String get sharedSplitBalanced => '합계가 맞습니다';
+
+  @override
+  String sharedSplitLeft(String amount) {
+    return '합계와 차이: $amount';
+  }
+
+  @override
+  String sharedYourShare(String amount) {
+    return '내 부담 $amount';
+  }
+
+  @override
+  String sharedRecordedBy(String name) {
+    return '기록한 사람: $name';
+  }
+
+  @override
+  String get sharedEntrySaved => '공동 비용을 저장했습니다';
+
+  @override
+  String get sharedEntryDeleted => '기록을 삭제했습니다';
+
+  @override
+  String get sharedDeleteEntryQ => '이 기록을 삭제할까요?';
+
+  @override
+  String get sharedDeleteEntryBody => '삭제 내용은 다음 그룹 파일과 함께 친구에게도 전달됩니다.';
+
+  @override
+  String get sharedDeleteGroup => '이 휴대폰에서 그룹 삭제';
+
+  @override
+  String sharedDeleteGroupQ(String name) {
+    return '$name 그룹을 삭제할까요?';
+  }
+
+  @override
+  String get sharedDeleteGroupBody =>
+      '그룹과 기록은 이 휴대폰에서만 삭제됩니다. 친구의 휴대폰에는 영향이 없습니다.';
+
+  @override
+  String get errSharedGroupName => '그룹 이름을 입력하세요(최대 40자).';
+
+  @override
+  String get errSharedMemberName => '멤버 이름을 입력하세요(최대 30자).';
+
+  @override
+  String get errSharedNeedMembers => '친구를 한 명 이상 추가하세요.';
+
+  @override
+  String get errSharedTooManyMembers => '그룹은 최대 20명입니다.';
+
+  @override
+  String get errSharedDuplicateName => '멤버마다 다른 이름이 필요합니다.';
+
+  @override
+  String get errSharedPickMembers => '누구와 나눌지 선택하세요.';
+
+  @override
+  String get errSharedSplitMismatch => '나눈 금액의 합이 총액과 같아야 합니다.';
+
+  @override
+  String get errSharedSettleSelf => '정산은 서로 다른 두 사람 사이여야 합니다.';
+
+  @override
+  String get errSharedPickYourself => '이 그룹에서 내 이름을 고르세요.';
+
+  @override
+  String get errSharedFileInvalid => 'Dhuwitku 그룹 파일이 아닙니다.';
+
+  @override
+  String get errSharedFileNewer => '더 새로운 Dhuwitku에서 만든 파일입니다. 앱을 먼저 업데이트하세요.';
+
+  @override
+  String get errSharedFileDamaged => '그룹 파일이 손상되었거나 불완전합니다.';
+
+  @override
+  String get sectionSharedHint => '공동 비용 그룹이 있을 때 표시됩니다';
+
+  @override
+  String get sharedSaveFile => '파일로 저장';
+
+  @override
+  String sharedShareText(String name) {
+    return '\"$name\" 그룹 파일입니다. Dhuwitku에서 여세요: 설정 > 더치페이 > 친구의 파일 열기.';
+  }
 }

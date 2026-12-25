@@ -14,7 +14,7 @@ void main() {
   test('move puts the section at the target index', () {
     final down = DashboardLayout.standard.move(0, 2); // assistant -> after quick actions
     expect(down.order.take(3), [DashboardSection.balance, DashboardSection.quickActions, DashboardSection.assistant]);
-    final up = DashboardLayout.standard.move(5, 0); // recent -> top
+    final up = DashboardLayout.standard.move(s.indexOf(DashboardSection.recent), 0); // recent -> top
     expect(up.order.first, DashboardSection.recent);
     expect(up.order.length, s.length);
   });
@@ -29,7 +29,7 @@ void main() {
 
   test('encode/decode round-trips order and hidden sections', () {
     final layout = DashboardLayout.standard
-        .move(5, 0)
+        .move(s.indexOf(DashboardSection.recent), 0)
         .toggle(DashboardSection.monthlySummary, visible: false);
     final restored = DashboardLayout.decode(layout.encode());
     expect(restored, layout);

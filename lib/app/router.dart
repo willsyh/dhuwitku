@@ -5,6 +5,7 @@ import '../features/budgets/presentation/budgets_screen.dart';
 import '../features/categories/presentation/categories_screen.dart';
 import '../features/dashboard/presentation/dashboard_layout_screen.dart';
 import '../features/settings/presentation/about_screen.dart';
+import '../features/shared/presentation/shared_groups_screen.dart';
 import 'home_shell.dart';
 
 abstract final class AppRoutes {
@@ -14,6 +15,7 @@ abstract final class AppRoutes {
   static const about = '/about';
   static const assistant = '/assistant';
   static const dashboardLayout = '/dashboard-layout';
+  static const shared = '/shared';
 }
 
 abstract final class AppRouter {
@@ -24,6 +26,7 @@ abstract final class AppRouter {
       AppRoutes.about => const AboutScreen(),
       AppRoutes.assistant => const AssistantScreen(),
       AppRoutes.dashboardLayout => const DashboardLayoutScreen(),
+      AppRoutes.shared => const SharedGroupsScreen(),
       _ => const HomeShell(),
     };
     return MaterialPageRoute(builder: (_) => page, settings: settings);

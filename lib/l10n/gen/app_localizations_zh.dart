@@ -1439,4 +1439,300 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get splashStatus4 => '马上就好！';
+
+  @override
+  String get sharedTitle => '分摊账单';
+
+  @override
+  String get sharedSubtitle => '与室友分摊开销';
+
+  @override
+  String get sharedNewGroup => '新建群组';
+
+  @override
+  String get sharedImportFile => '打开朋友的文件';
+
+  @override
+  String get sharedJoinFromFile => '通过朋友的文件加入';
+
+  @override
+  String get sharedEmptyTitle => '还没有分摊群组';
+
+  @override
+  String get sharedEmptyMessage => '记录电费、网费、桶装水等共同开销，看清谁该付给谁。';
+
+  @override
+  String get sharedHowTitle => '使用方法';
+
+  @override
+  String get sharedHow1 => '用你和室友的名字创建群组。';
+
+  @override
+  String get sharedHow2 => '记录每笔共同开销：谁付的钱、分给谁。';
+
+  @override
+  String get sharedHow3 => '把群组文件发给朋友（例如通过聊天软件）。对方在 Dhuwitku 中打开，你们就能看到相同的记录。';
+
+  @override
+  String get sharedGroupName => '群组名称';
+
+  @override
+  String get sharedGroupNameHint => '例如：合租屋';
+
+  @override
+  String get sharedYourName => '你的名字';
+
+  @override
+  String sharedFriendName(int number) {
+    return '朋友 $number';
+  }
+
+  @override
+  String get sharedAddMember => '添加成员';
+
+  @override
+  String get sharedMemberName => '成员名字';
+
+  @override
+  String get sharedCreate => '创建群组';
+
+  @override
+  String get sharedGroupCreated => '群组已创建';
+
+  @override
+  String get sharedYou => '你';
+
+  @override
+  String sharedMemberMe(String name) {
+    return '$name（你）';
+  }
+
+  @override
+  String sharedYouOwe(String amount, String name) {
+    return '你需要付给$name $amount';
+  }
+
+  @override
+  String sharedOwesYou(String name, String amount) {
+    return '$name需要付给你 $amount';
+  }
+
+  @override
+  String sharedOwes(String from, String amount, String to) {
+    return '$from需要付给$to $amount';
+  }
+
+  @override
+  String sharedStatusOwed(String amount) {
+    return '你将收回 $amount';
+  }
+
+  @override
+  String sharedStatusOwe(String amount) {
+    return '你需要付 $amount';
+  }
+
+  @override
+  String get sharedStatusSettled => '已全部结清';
+
+  @override
+  String get sharedSettledShort => '已结清';
+
+  @override
+  String get sharedWhoPaysWhom => '谁付给谁';
+
+  @override
+  String get sharedAllSettled => '大家都已结清，无需付款。';
+
+  @override
+  String get sharedSettle => '结清';
+
+  @override
+  String get sharedSettleTitle => '记录还款';
+
+  @override
+  String get sharedSettlePartialHint => '如果只付了一部分，请修改金额。';
+
+  @override
+  String get sharedSettled => '已记录还款';
+
+  @override
+  String sharedSettlementTitle(String from, String to) {
+    return '$from付给$to';
+  }
+
+  @override
+  String get sharedSyncHint => '只有把群组文件发给朋友后，他们才能看到新记录。';
+
+  @override
+  String get sharedSend => '发送';
+
+  @override
+  String get sharedSendFile => '发送给朋友';
+
+  @override
+  String get sharedFileSaved => '群组文件已保存，请发送给朋友。';
+
+  @override
+  String sharedJoined(String name) {
+    return '已加入$name';
+  }
+
+  @override
+  String sharedImported(int count) {
+    return '已合并朋友的 $count 项更改';
+  }
+
+  @override
+  String get sharedUpToDate => '已是最新';
+
+  @override
+  String get sharedWhoAreYou => '你是哪一位？';
+
+  @override
+  String sharedWhoAreYouHint(String name) {
+    return '此手机上还没有“$name”。请选择你的名字。';
+  }
+
+  @override
+  String get sharedMembers => '成员';
+
+  @override
+  String sharedPaidShare(String paid, String share) {
+    return '已付 $paid · 应摊 $share';
+  }
+
+  @override
+  String get sharedHistory => '记录';
+
+  @override
+  String get sharedNoEntries => '还没有记录';
+
+  @override
+  String get sharedNoEntriesHint => '每当有人为大家付钱时，点“记录分摊”。';
+
+  @override
+  String get sharedAddExpense => '记录分摊';
+
+  @override
+  String get sharedEditExpense => '编辑分摊';
+
+  @override
+  String get sharedExpenseTitle => '用途';
+
+  @override
+  String get sharedExpenseTitleHint => '电费、网费、桶装水…';
+
+  @override
+  String get sharedUntitled => '分摊';
+
+  @override
+  String sharedPaidBy(String name) {
+    return '$name付款';
+  }
+
+  @override
+  String get sharedPaidByLabel => '付款人';
+
+  @override
+  String get sharedSplit => '分摊给';
+
+  @override
+  String get sharedSplitEqual => '平均';
+
+  @override
+  String get sharedSplitCustom => '按金额';
+
+  @override
+  String sharedPerPerson(String amount) {
+    return '每人 $amount';
+  }
+
+  @override
+  String get sharedSplitBalanced => '分摊金额已对上';
+
+  @override
+  String sharedSplitLeft(String amount) {
+    return '与总额相差：$amount';
+  }
+
+  @override
+  String sharedYourShare(String amount) {
+    return '你应摊 $amount';
+  }
+
+  @override
+  String sharedRecordedBy(String name) {
+    return '记录人：$name';
+  }
+
+  @override
+  String get sharedEntrySaved => '已保存分摊';
+
+  @override
+  String get sharedEntryDeleted => '记录已删除';
+
+  @override
+  String get sharedDeleteEntryQ => '删除这条记录？';
+
+  @override
+  String get sharedDeleteEntryBody => '删除操作会随下一个群组文件同步给朋友。';
+
+  @override
+  String get sharedDeleteGroup => '从此手机删除群组';
+
+  @override
+  String sharedDeleteGroupQ(String name) {
+    return '删除$name？';
+  }
+
+  @override
+  String get sharedDeleteGroupBody => '群组及其记录只会从此手机删除，不影响朋友的手机。';
+
+  @override
+  String get errSharedGroupName => '请输入群组名称（最多 40 个字符）。';
+
+  @override
+  String get errSharedMemberName => '请输入成员名字（最多 30 个字符）。';
+
+  @override
+  String get errSharedNeedMembers => '请至少添加一位朋友。';
+
+  @override
+  String get errSharedTooManyMembers => '一个群组最多 20 人。';
+
+  @override
+  String get errSharedDuplicateName => '每位成员的名字必须不同。';
+
+  @override
+  String get errSharedPickMembers => '请选择参与分摊的人。';
+
+  @override
+  String get errSharedSplitMismatch => '分摊金额之和必须等于总额。';
+
+  @override
+  String get errSharedSettleSelf => '还款必须在两个不同的人之间。';
+
+  @override
+  String get errSharedPickYourself => '请在此群组中选择你的名字。';
+
+  @override
+  String get errSharedFileInvalid => '这不是 Dhuwitku 分摊群组文件。';
+
+  @override
+  String get errSharedFileNewer => '此文件来自更新版本的 Dhuwitku，请先更新应用。';
+
+  @override
+  String get errSharedFileDamaged => '分摊群组文件已损坏或不完整。';
+
+  @override
+  String get sectionSharedHint => '有分摊群组时显示';
+
+  @override
+  String get sharedSaveFile => '保存为文件';
+
+  @override
+  String sharedShareText(String name) {
+    return '分摊群组文件“$name”。请在 Dhuwitku 中打开：设置 > 分摊账单 > 打开朋友的文件。';
+  }
 }

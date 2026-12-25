@@ -10,7 +10,9 @@ export 'tables.dart';
 
 part 'app_database.g.dart';
 
-@DriftDatabase(tables: [Categories, Transactions, Budgets, AppSettings])
+@DriftDatabase(
+  tables: [Categories, Transactions, Budgets, AppSettings, SharedGroups, SharedMembers, SharedEntries],
+)
 class AppDatabase extends _$AppDatabase {
   AppDatabase(super.executor);
 
@@ -30,7 +32,7 @@ class AppDatabase extends _$AppDatabase {
   }
 
   /// Bump this and add a step in [migration] whenever the schema changes.
-  static const currentSchemaVersion = 1;
+  static const currentSchemaVersion = 2;
 
   @override
   int get schemaVersion => currentSchemaVersion;
@@ -51,8 +53,15 @@ class AppDatabase extends _$AppDatabase {
           await seedDefaultCategories();
         },
         onUpgrade: (m, from, to) async {
-          // Future schema changes go here, one step per version, e.g.
-          // if (from < 2) { await m.addColumn(transactions, transactions.note); }
+          // One step per version, e.g. `if (from < 3) { await m.addColumn(...); }`
+          if (from < 2) {
+            // Patungan (shared expenses).
+            await m.createTable(sharedGroups);
+            await m.createTable(sharedMembers);
+            await m.createTable(sharedEntries);
+            await m.createIndex(idxSharedMembersGroup);
+            await m.createIndex(idxSharedEntriesGroup);
+          }
         },
         beforeOpen: (details) async {
           await customStatement('PRAGMA foreign_keys = ON');
@@ -79,6 +88,7 @@ class AppDatabase extends _$AppDatabase {
 
   /// Removes every user record and restores the default categories.
   Future<void> resetAllData() => transaction(() async {
+        await delete(sharedGroups).go(); // members and entries cascade
         await delete(budgets).go();
         await delete(transactions).go();
         await delete(categories).go();

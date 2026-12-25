@@ -1472,4 +1472,315 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get splashStatus4 => 'Sebentar lagi siap!';
+
+  @override
+  String get sharedTitle => 'Patungan';
+
+  @override
+  String get sharedSubtitle => 'Bagi pengeluaran bersama teman kos';
+
+  @override
+  String get sharedNewGroup => 'Grup baru';
+
+  @override
+  String get sharedImportFile => 'Buka file dari teman';
+
+  @override
+  String get sharedJoinFromFile => 'Gabung dari file teman';
+
+  @override
+  String get sharedEmptyTitle => 'Belum ada grup patungan';
+
+  @override
+  String get sharedEmptyMessage =>
+      'Catat pengeluaran bersama, misalnya listrik, wifi, atau galon, dan lihat siapa yang perlu bayar ke siapa.';
+
+  @override
+  String get sharedHowTitle => 'Cara kerjanya';
+
+  @override
+  String get sharedHow1 => 'Buat grup dan tulis nama kamu serta teman kos.';
+
+  @override
+  String get sharedHow2 =>
+      'Catat setiap pengeluaran bersama: siapa yang bayar dan dibagi ke siapa.';
+
+  @override
+  String get sharedHow3 =>
+      'Kirim file grup ke teman (misalnya lewat WhatsApp). Teman membukanya di Dhuwitku, jadi kalian melihat catatan yang sama.';
+
+  @override
+  String get sharedGroupName => 'Nama grup';
+
+  @override
+  String get sharedGroupNameHint => 'Misalnya Kos Melati';
+
+  @override
+  String get sharedYourName => 'Nama kamu';
+
+  @override
+  String sharedFriendName(int number) {
+    return 'Nama teman $number';
+  }
+
+  @override
+  String get sharedAddMember => 'Tambah anggota';
+
+  @override
+  String get sharedMemberName => 'Nama anggota';
+
+  @override
+  String get sharedCreate => 'Buat grup';
+
+  @override
+  String get sharedGroupCreated => 'Grup dibuat';
+
+  @override
+  String get sharedYou => 'Kamu';
+
+  @override
+  String sharedMemberMe(String name) {
+    return '$name (kamu)';
+  }
+
+  @override
+  String sharedYouOwe(String amount, String name) {
+    return 'Kamu perlu bayar $amount ke $name';
+  }
+
+  @override
+  String sharedOwesYou(String name, String amount) {
+    return '$name perlu bayar $amount ke kamu';
+  }
+
+  @override
+  String sharedOwes(String from, String amount, String to) {
+    return '$from perlu bayar $amount ke $to';
+  }
+
+  @override
+  String sharedStatusOwed(String amount) {
+    return 'Kamu akan menerima $amount';
+  }
+
+  @override
+  String sharedStatusOwe(String amount) {
+    return 'Kamu perlu bayar $amount';
+  }
+
+  @override
+  String get sharedStatusSettled => 'Semua lunas';
+
+  @override
+  String get sharedSettledShort => 'Lunas';
+
+  @override
+  String get sharedWhoPaysWhom => 'Siapa bayar ke siapa';
+
+  @override
+  String get sharedAllSettled =>
+      'Semua sudah lunas. Tidak ada yang perlu dibayar.';
+
+  @override
+  String get sharedSettle => 'Lunasi';
+
+  @override
+  String get sharedSettleTitle => 'Catat pelunasan';
+
+  @override
+  String get sharedSettlePartialHint =>
+      'Ubah jumlahnya kalau baru dibayar sebagian.';
+
+  @override
+  String get sharedSettled => 'Pelunasan dicatat';
+
+  @override
+  String sharedSettlementTitle(String from, String to) {
+    return '$from membayar $to';
+  }
+
+  @override
+  String get sharedSyncHint =>
+      'Teman hanya melihat catatan baru setelah kamu mengirim file grup ini.';
+
+  @override
+  String get sharedSend => 'Kirim';
+
+  @override
+  String get sharedSendFile => 'Kirim ke teman';
+
+  @override
+  String get sharedFileSaved =>
+      'File grup disimpan. Kirim file ini ke teman kamu.';
+
+  @override
+  String sharedJoined(String name) {
+    return 'Bergabung ke grup $name';
+  }
+
+  @override
+  String sharedImported(int count) {
+    return '$count perubahan dari teman digabungkan';
+  }
+
+  @override
+  String get sharedUpToDate => 'Sudah sama, tidak ada catatan baru';
+
+  @override
+  String get sharedWhoAreYou => 'Kamu yang mana?';
+
+  @override
+  String sharedWhoAreYouHint(String name) {
+    return 'Grup \"$name\" baru ada di HP ini. Pilih nama kamu.';
+  }
+
+  @override
+  String get sharedMembers => 'Anggota';
+
+  @override
+  String sharedPaidShare(String paid, String share) {
+    return 'Bayar $paid · Bagian $share';
+  }
+
+  @override
+  String get sharedHistory => 'Riwayat';
+
+  @override
+  String get sharedNoEntries => 'Belum ada catatan';
+
+  @override
+  String get sharedNoEntriesHint =>
+      'Tekan \"Catat patungan\" setiap ada yang membayar untuk bersama.';
+
+  @override
+  String get sharedAddExpense => 'Catat patungan';
+
+  @override
+  String get sharedEditExpense => 'Ubah patungan';
+
+  @override
+  String get sharedExpenseTitle => 'Untuk apa';
+
+  @override
+  String get sharedExpenseTitleHint => 'Listrik, wifi, galon...';
+
+  @override
+  String get sharedUntitled => 'Patungan';
+
+  @override
+  String sharedPaidBy(String name) {
+    return 'Dibayar $name';
+  }
+
+  @override
+  String get sharedPaidByLabel => 'Dibayar oleh';
+
+  @override
+  String get sharedSplit => 'Dibagi ke';
+
+  @override
+  String get sharedSplitEqual => 'Rata';
+
+  @override
+  String get sharedSplitCustom => 'Nominal';
+
+  @override
+  String sharedPerPerson(String amount) {
+    return '$amount per orang';
+  }
+
+  @override
+  String get sharedSplitBalanced => 'Pembagian sudah pas';
+
+  @override
+  String sharedSplitLeft(String amount) {
+    return 'Selisih dengan total: $amount';
+  }
+
+  @override
+  String sharedYourShare(String amount) {
+    return 'Bagianmu $amount';
+  }
+
+  @override
+  String sharedRecordedBy(String name) {
+    return 'Dicatat oleh $name';
+  }
+
+  @override
+  String get sharedEntrySaved => 'Patungan disimpan';
+
+  @override
+  String get sharedEntryDeleted => 'Catatan dihapus';
+
+  @override
+  String get sharedDeleteEntryQ => 'Hapus catatan ini?';
+
+  @override
+  String get sharedDeleteEntryBody =>
+      'Penghapusan ikut terkirim ke teman lewat file grup berikutnya.';
+
+  @override
+  String get sharedDeleteGroup => 'Hapus grup dari HP ini';
+
+  @override
+  String sharedDeleteGroupQ(String name) {
+    return 'Hapus grup $name?';
+  }
+
+  @override
+  String get sharedDeleteGroupBody =>
+      'Grup dan semua catatannya dihapus dari HP ini saja. Data di HP teman tidak berubah.';
+
+  @override
+  String get errSharedGroupName => 'Nama grup wajib diisi (maks. 40 karakter).';
+
+  @override
+  String get errSharedMemberName =>
+      'Nama anggota wajib diisi (maks. 30 karakter).';
+
+  @override
+  String get errSharedNeedMembers => 'Isi minimal satu nama teman.';
+
+  @override
+  String get errSharedTooManyMembers => 'Satu grup maksimal 20 orang.';
+
+  @override
+  String get errSharedDuplicateName =>
+      'Setiap anggota harus punya nama berbeda.';
+
+  @override
+  String get errSharedPickMembers => 'Pilih siapa saja yang ikut patungan.';
+
+  @override
+  String get errSharedSplitMismatch =>
+      'Jumlah pembagian harus sama dengan total.';
+
+  @override
+  String get errSharedSettleSelf =>
+      'Pelunasan harus antara dua orang yang berbeda.';
+
+  @override
+  String get errSharedPickYourself => 'Pilih nama kamu di grup ini.';
+
+  @override
+  String get errSharedFileInvalid => 'Ini bukan file patungan Dhuwitku.';
+
+  @override
+  String get errSharedFileNewer =>
+      'File ini dibuat versi Dhuwitku yang lebih baru. Perbarui aplikasi dulu.';
+
+  @override
+  String get errSharedFileDamaged => 'File patungan rusak atau tidak lengkap.';
+
+  @override
+  String get sectionSharedHint => 'Muncul jika kamu punya grup patungan';
+
+  @override
+  String get sharedSaveFile => 'Simpan sebagai file';
+
+  @override
+  String sharedShareText(String name) {
+    return 'File patungan \"$name\". Buka di Dhuwitku: Pengaturan > Patungan > Buka file dari teman.';
+  }
 }

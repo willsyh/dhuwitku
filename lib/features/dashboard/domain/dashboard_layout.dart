@@ -4,6 +4,7 @@ enum DashboardSection {
   balance,
   quickActions,
   budgetAlerts,
+  shared,
   monthlySummary,
   recent;
 

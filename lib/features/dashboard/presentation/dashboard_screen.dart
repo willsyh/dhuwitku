@@ -17,6 +17,8 @@ import '../../../l10n/l10n.dart';
 import '../../budgets/presentation/budget_providers.dart';
 import '../../receipt_scan/presentation/receipt_scan_flow.dart';
 import '../../settings/presentation/settings_providers.dart';
+import '../../shared/presentation/shared_groups_screen.dart';
+import '../../shared/presentation/shared_providers.dart';
 import '../../statistics/presentation/charts.dart';
 import '../../transactions/presentation/quick_add_sheet.dart';
 import '../../transactions/presentation/transaction_providers.dart';
@@ -144,6 +146,24 @@ class DashboardScreen extends ConsumerWidget {
                   money: money,
                   onTap: () => Navigator.pushNamed(context, AppRoutes.budgets),
                 ),
+              ),
+          ],
+        );
+      case DashboardSection.shared:
+        final groups = ref.watch(sharedGroupsProvider).value ?? const [];
+        if (groups.isEmpty) return null;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SectionHeader(
+              title: l.sharedTitle,
+              actionLabel: l.seeAll,
+              onAction: () => Navigator.pushNamed(context, AppRoutes.shared),
+            ),
+            for (final (i, g) in groups.take(3).indexed)
+              Padding(
+                padding: EdgeInsets.only(top: i == 0 ? 0 : 8),
+                child: SharedGroupCard(group: g, money: money.format),
               ),
           ],
         );

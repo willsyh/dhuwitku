@@ -1446,4 +1446,300 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get splashStatus4 => 'もうすぐ完了！';
+
+  @override
+  String get sharedTitle => '割り勘';
+
+  @override
+  String get sharedSubtitle => 'ルームメイトと費用を分担';
+
+  @override
+  String get sharedNewGroup => '新しいグループ';
+
+  @override
+  String get sharedImportFile => '友達のファイルを開く';
+
+  @override
+  String get sharedJoinFromFile => '友達のファイルから参加';
+
+  @override
+  String get sharedEmptyTitle => '割り勘グループはまだありません';
+
+  @override
+  String get sharedEmptyMessage => '電気代、Wi-Fi、水などの共有費用を記録し、誰が誰に払うか確認できます。';
+
+  @override
+  String get sharedHowTitle => '使い方';
+
+  @override
+  String get sharedHow1 => '自分とルームメイトの名前でグループを作成します。';
+
+  @override
+  String get sharedHow2 => '共有費用ごとに、誰が払い誰と分けるかを記録します。';
+
+  @override
+  String get sharedHow3 => 'グループのファイルを友達に送ります（チャットなど）。Dhuwitkuで開けば同じ記録を見られます。';
+
+  @override
+  String get sharedGroupName => 'グループ名';
+
+  @override
+  String get sharedGroupNameHint => '例：シェアハウス';
+
+  @override
+  String get sharedYourName => 'あなたの名前';
+
+  @override
+  String sharedFriendName(int number) {
+    return '友達 $number';
+  }
+
+  @override
+  String get sharedAddMember => 'メンバーを追加';
+
+  @override
+  String get sharedMemberName => 'メンバー名';
+
+  @override
+  String get sharedCreate => 'グループを作成';
+
+  @override
+  String get sharedGroupCreated => 'グループを作成しました';
+
+  @override
+  String get sharedYou => 'あなた';
+
+  @override
+  String sharedMemberMe(String name) {
+    return '$name（あなた）';
+  }
+
+  @override
+  String sharedYouOwe(String amount, String name) {
+    return 'あなたは$nameに$amount払う必要があります';
+  }
+
+  @override
+  String sharedOwesYou(String name, String amount) {
+    return '$nameはあなたに$amount払う必要があります';
+  }
+
+  @override
+  String sharedOwes(String from, String amount, String to) {
+    return '$fromは$toに$amount払う必要があります';
+  }
+
+  @override
+  String sharedStatusOwed(String amount) {
+    return '$amount受け取る予定';
+  }
+
+  @override
+  String sharedStatusOwe(String amount) {
+    return '$amount支払う必要があります';
+  }
+
+  @override
+  String get sharedStatusSettled => 'すべて精算済み';
+
+  @override
+  String get sharedSettledShort => '精算済み';
+
+  @override
+  String get sharedWhoPaysWhom => '誰が誰に払うか';
+
+  @override
+  String get sharedAllSettled => '全員精算済みです。支払いはありません。';
+
+  @override
+  String get sharedSettle => '精算';
+
+  @override
+  String get sharedSettleTitle => '支払いを記録';
+
+  @override
+  String get sharedSettlePartialHint => '一部だけ払った場合は金額を変更してください。';
+
+  @override
+  String get sharedSettled => '支払いを記録しました';
+
+  @override
+  String sharedSettlementTitle(String from, String to) {
+    return '$fromが$toに支払い';
+  }
+
+  @override
+  String get sharedSyncHint => '新しい記録は、このグループのファイルを送った後に友達に表示されます。';
+
+  @override
+  String get sharedSend => '送る';
+
+  @override
+  String get sharedSendFile => '友達に送る';
+
+  @override
+  String get sharedFileSaved => 'グループのファイルを保存しました。友達に送ってください。';
+
+  @override
+  String sharedJoined(String name) {
+    return '$nameに参加しました';
+  }
+
+  @override
+  String sharedImported(int count) {
+    return '友達の変更を$count件取り込みました';
+  }
+
+  @override
+  String get sharedUpToDate => 'すでに最新です';
+
+  @override
+  String get sharedWhoAreYou => 'あなたはどれですか？';
+
+  @override
+  String sharedWhoAreYouHint(String name) {
+    return '「$name」はこの端末では初めてです。自分の名前を選んでください。';
+  }
+
+  @override
+  String get sharedMembers => 'メンバー';
+
+  @override
+  String sharedPaidShare(String paid, String share) {
+    return '支払 $paid · 負担 $share';
+  }
+
+  @override
+  String get sharedHistory => '履歴';
+
+  @override
+  String get sharedNoEntries => 'まだ記録がありません';
+
+  @override
+  String get sharedNoEntriesHint => '誰かがみんなの分を払ったら「割り勘を記録」を押してください。';
+
+  @override
+  String get sharedAddExpense => '割り勘を記録';
+
+  @override
+  String get sharedEditExpense => '割り勘を編集';
+
+  @override
+  String get sharedExpenseTitle => '内容';
+
+  @override
+  String get sharedExpenseTitleHint => '電気代、Wi-Fi、水…';
+
+  @override
+  String get sharedUntitled => '割り勘';
+
+  @override
+  String sharedPaidBy(String name) {
+    return '$nameが支払い';
+  }
+
+  @override
+  String get sharedPaidByLabel => '支払った人';
+
+  @override
+  String get sharedSplit => '分ける相手';
+
+  @override
+  String get sharedSplitEqual => '均等';
+
+  @override
+  String get sharedSplitCustom => '金額指定';
+
+  @override
+  String sharedPerPerson(String amount) {
+    return '1人あたり$amount';
+  }
+
+  @override
+  String get sharedSplitBalanced => '合計が一致しています';
+
+  @override
+  String sharedSplitLeft(String amount) {
+    return '合計との差：$amount';
+  }
+
+  @override
+  String sharedYourShare(String amount) {
+    return 'あなたの負担 $amount';
+  }
+
+  @override
+  String sharedRecordedBy(String name) {
+    return '記録者：$name';
+  }
+
+  @override
+  String get sharedEntrySaved => '割り勘を保存しました';
+
+  @override
+  String get sharedEntryDeleted => '記録を削除しました';
+
+  @override
+  String get sharedDeleteEntryQ => 'この記録を削除しますか？';
+
+  @override
+  String get sharedDeleteEntryBody => '削除は次のグループファイルで友達にも反映されます。';
+
+  @override
+  String get sharedDeleteGroup => 'この端末からグループを削除';
+
+  @override
+  String sharedDeleteGroupQ(String name) {
+    return '$nameを削除しますか？';
+  }
+
+  @override
+  String get sharedDeleteGroupBody => 'グループと記録はこの端末からのみ削除されます。友達の端末には影響しません。';
+
+  @override
+  String get errSharedGroupName => 'グループ名を入力してください（40文字以内）。';
+
+  @override
+  String get errSharedMemberName => 'メンバー名を入力してください（30文字以内）。';
+
+  @override
+  String get errSharedNeedMembers => '友達を1人以上追加してください。';
+
+  @override
+  String get errSharedTooManyMembers => 'グループは最大20人です。';
+
+  @override
+  String get errSharedDuplicateName => 'メンバーの名前はそれぞれ別にしてください。';
+
+  @override
+  String get errSharedPickMembers => '誰と分けるか選んでください。';
+
+  @override
+  String get errSharedSplitMismatch => '分担額の合計を総額と一致させてください。';
+
+  @override
+  String get errSharedSettleSelf => '支払いは別々の2人の間で記録してください。';
+
+  @override
+  String get errSharedPickYourself => 'このグループで自分の名前を選んでください。';
+
+  @override
+  String get errSharedFileInvalid => 'Dhuwitkuの割り勘ファイルではありません。';
+
+  @override
+  String get errSharedFileNewer => '新しいバージョンのDhuwitkuで作られたファイルです。アプリを更新してください。';
+
+  @override
+  String get errSharedFileDamaged => '割り勘ファイルが壊れているか不完全です。';
+
+  @override
+  String get sectionSharedHint => '割り勘グループがあるときに表示されます';
+
+  @override
+  String get sharedSaveFile => 'ファイルとして保存';
+
+  @override
+  String sharedShareText(String name) {
+    return '割り勘ファイル「$name」。Dhuwitkuで開いてください：設定 > 割り勘 > 友達のファイルを開く。';
+  }
 }

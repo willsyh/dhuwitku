@@ -1520,4 +1520,313 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get splashStatus4 => 'Almost ready!';
+
+  @override
+  String get sharedTitle => 'Split Bills';
+
+  @override
+  String get sharedSubtitle => 'Share expenses with roommates';
+
+  @override
+  String get sharedNewGroup => 'New group';
+
+  @override
+  String get sharedImportFile => 'Open file from a friend';
+
+  @override
+  String get sharedJoinFromFile => 'Join from a friend\'s file';
+
+  @override
+  String get sharedEmptyTitle => 'No shared groups yet';
+
+  @override
+  String get sharedEmptyMessage =>
+      'Record shared costs like electricity, wifi or water, and see who owes whom.';
+
+  @override
+  String get sharedHowTitle => 'How it works';
+
+  @override
+  String get sharedHow1 =>
+      'Create a group with your name and your roommates\' names.';
+
+  @override
+  String get sharedHow2 =>
+      'Record each shared cost: who paid and who it is split between.';
+
+  @override
+  String get sharedHow3 =>
+      'Send the group file to your friend (e.g. by chat). They open it in Dhuwitku, so you both see the same records.';
+
+  @override
+  String get sharedGroupName => 'Group name';
+
+  @override
+  String get sharedGroupNameHint => 'e.g. Our flat';
+
+  @override
+  String get sharedYourName => 'Your name';
+
+  @override
+  String sharedFriendName(int number) {
+    return 'Friend $number';
+  }
+
+  @override
+  String get sharedAddMember => 'Add member';
+
+  @override
+  String get sharedMemberName => 'Member name';
+
+  @override
+  String get sharedCreate => 'Create group';
+
+  @override
+  String get sharedGroupCreated => 'Group created';
+
+  @override
+  String get sharedYou => 'You';
+
+  @override
+  String sharedMemberMe(String name) {
+    return '$name (you)';
+  }
+
+  @override
+  String sharedYouOwe(String amount, String name) {
+    return 'You owe $name $amount';
+  }
+
+  @override
+  String sharedOwesYou(String name, String amount) {
+    return '$name owes you $amount';
+  }
+
+  @override
+  String sharedOwes(String from, String amount, String to) {
+    return '$from owes $to $amount';
+  }
+
+  @override
+  String sharedStatusOwed(String amount) {
+    return 'You get back $amount';
+  }
+
+  @override
+  String sharedStatusOwe(String amount) {
+    return 'You owe $amount';
+  }
+
+  @override
+  String get sharedStatusSettled => 'All settled';
+
+  @override
+  String get sharedSettledShort => 'Settled';
+
+  @override
+  String get sharedWhoPaysWhom => 'Who pays whom';
+
+  @override
+  String get sharedAllSettled => 'Everyone is settled up. Nothing to pay.';
+
+  @override
+  String get sharedSettle => 'Settle';
+
+  @override
+  String get sharedSettleTitle => 'Record a payment';
+
+  @override
+  String get sharedSettlePartialHint =>
+      'Change the amount if only part was paid.';
+
+  @override
+  String get sharedSettled => 'Payment recorded';
+
+  @override
+  String sharedSettlementTitle(String from, String to) {
+    return '$from paid $to';
+  }
+
+  @override
+  String get sharedSyncHint =>
+      'Your friends only see new records after you send them this group\'s file.';
+
+  @override
+  String get sharedSend => 'Send';
+
+  @override
+  String get sharedSendFile => 'Send to friends';
+
+  @override
+  String get sharedFileSaved => 'Group file saved. Send it to your friends.';
+
+  @override
+  String sharedJoined(String name) {
+    return 'Joined $name';
+  }
+
+  @override
+  String sharedImported(int count) {
+    return '$count changes from your friend merged';
+  }
+
+  @override
+  String get sharedUpToDate => 'Already up to date';
+
+  @override
+  String get sharedWhoAreYou => 'Which one are you?';
+
+  @override
+  String sharedWhoAreYouHint(String name) {
+    return '\"$name\" is new on this phone. Pick your name.';
+  }
+
+  @override
+  String get sharedMembers => 'Members';
+
+  @override
+  String sharedPaidShare(String paid, String share) {
+    return 'Paid $paid · Share $share';
+  }
+
+  @override
+  String get sharedHistory => 'History';
+
+  @override
+  String get sharedNoEntries => 'Nothing recorded yet';
+
+  @override
+  String get sharedNoEntriesHint =>
+      'Tap \"Add shared cost\" whenever someone pays for the group.';
+
+  @override
+  String get sharedAddExpense => 'Add shared cost';
+
+  @override
+  String get sharedEditExpense => 'Edit shared cost';
+
+  @override
+  String get sharedExpenseTitle => 'What for';
+
+  @override
+  String get sharedExpenseTitleHint => 'Electricity, wifi, water...';
+
+  @override
+  String get sharedUntitled => 'Shared cost';
+
+  @override
+  String sharedPaidBy(String name) {
+    return 'Paid by $name';
+  }
+
+  @override
+  String get sharedPaidByLabel => 'Paid by';
+
+  @override
+  String get sharedSplit => 'Split between';
+
+  @override
+  String get sharedSplitEqual => 'Equally';
+
+  @override
+  String get sharedSplitCustom => 'Amounts';
+
+  @override
+  String sharedPerPerson(String amount) {
+    return '$amount each';
+  }
+
+  @override
+  String get sharedSplitBalanced => 'Split adds up';
+
+  @override
+  String sharedSplitLeft(String amount) {
+    return 'Difference from total: $amount';
+  }
+
+  @override
+  String sharedYourShare(String amount) {
+    return 'Your share $amount';
+  }
+
+  @override
+  String sharedRecordedBy(String name) {
+    return 'Recorded by $name';
+  }
+
+  @override
+  String get sharedEntrySaved => 'Shared cost saved';
+
+  @override
+  String get sharedEntryDeleted => 'Record deleted';
+
+  @override
+  String get sharedDeleteEntryQ => 'Delete this record?';
+
+  @override
+  String get sharedDeleteEntryBody =>
+      'The deletion also reaches your friends with the next group file.';
+
+  @override
+  String get sharedDeleteGroup => 'Remove group from this phone';
+
+  @override
+  String sharedDeleteGroupQ(String name) {
+    return 'Remove $name?';
+  }
+
+  @override
+  String get sharedDeleteGroupBody =>
+      'The group and its records are removed from this phone only. Your friends\' phones are not affected.';
+
+  @override
+  String get errSharedGroupName => 'Enter a group name (max 40 characters).';
+
+  @override
+  String get errSharedMemberName => 'Enter a member name (max 30 characters).';
+
+  @override
+  String get errSharedNeedMembers => 'Add at least one friend.';
+
+  @override
+  String get errSharedTooManyMembers => 'A group can have at most 20 people.';
+
+  @override
+  String get errSharedDuplicateName => 'Each member needs a different name.';
+
+  @override
+  String get errSharedPickMembers => 'Choose who shares this cost.';
+
+  @override
+  String get errSharedSplitMismatch => 'The split must add up to the total.';
+
+  @override
+  String get errSharedSettleSelf =>
+      'A payment must be between two different people.';
+
+  @override
+  String get errSharedPickYourself => 'Pick your name in this group.';
+
+  @override
+  String get errSharedFileInvalid =>
+      'This is not a Dhuwitku shared group file.';
+
+  @override
+  String get errSharedFileNewer =>
+      'This file comes from a newer Dhuwitku. Update the app first.';
+
+  @override
+  String get errSharedFileDamaged =>
+      'The shared group file is damaged or incomplete.';
+
+  @override
+  String get sectionSharedHint => 'Appears when you have a shared group';
+
+  @override
+  String get sharedSaveFile => 'Save as file';
+
+  @override
+  String sharedShareText(String name) {
+    return 'Shared group file \"$name\". Open it in Dhuwitku: Settings > Split Bills > Open file from a friend.';
+  }
 }

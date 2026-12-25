@@ -71,3 +71,53 @@ class AppSettings extends Table {
   TextColumn get settingKey => text().unique()();
   TextColumn get settingValue => text()();
 }
+
+// ---- Patungan (shared expenses between people, e.g. roommates) -------------
+// Rows carry a random `uid` so two phones can exchange a group file and merge
+// it: the newest `updatedAt` wins, and deletions are kept as `deleted` rows so
+// they reach the other phone too.
+
+@DataClassName('SharedGroupRow')
+class SharedGroups extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get uid => text().unique()();
+  TextColumn get name => text().withLength(min: 1, max: 40)();
+
+  /// Which member is the person using this phone.
+  TextColumn get myMemberUid => text()();
+  DateTimeColumn get updatedAt => dateTime()();
+}
+
+@DataClassName('SharedMemberRow')
+@TableIndex(name: 'idx_shared_members_group', columns: {#groupUid})
+class SharedMembers extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get uid => text().unique()();
+  TextColumn get groupUid =>
+      text().references(SharedGroups, #uid, onDelete: KeyAction.cascade)();
+  TextColumn get name => text().withLength(min: 1, max: 30)();
+  DateTimeColumn get updatedAt => dateTime()();
+}
+
+@DataClassName('SharedEntryRow')
+@TableIndex(name: 'idx_shared_entries_group', columns: {#groupUid})
+class SharedEntries extends Table {
+  IntColumn get id => integer().autoIncrement()();
+  TextColumn get uid => text().unique()();
+  TextColumn get groupUid =>
+      text().references(SharedGroups, #uid, onDelete: KeyAction.cascade)();
+
+  /// 'expense' (someone paid for several people) or 'settlement' (one person
+  /// paid another back).
+  TextColumn get kind => text().check(kind.isIn(const ['expense', 'settlement']))();
+  TextColumn get title => text().nullable().withLength(max: 60)();
+  IntColumn get amount => integer().check(amount.isBiggerThanValue(0))();
+  TextColumn get paidByUid => text()();
+
+  /// JSON object: member uid -> that member's share, summing to [amount].
+  TextColumn get splits => text()();
+  DateTimeColumn get entryDate => dateTime()();
+  TextColumn get createdByUid => text()();
+  DateTimeColumn get updatedAt => dateTime()();
+  BoolColumn get deleted => boolean().withDefault(const Constant(false))();
+}
